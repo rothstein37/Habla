@@ -1,0 +1,28 @@
+name: One-off PCIC vocabulary audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/cefr_audit.py'
+      - '.github/workflows/cefr-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check parser fixture
+        run: python3 tools/cefr_audit.py --fixtures
+      - name: Compare with PCIC
+        run: python3 tools/cefr_audit.py --out cefr-audit.csv
+      - name: Save candidate matches
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cefr-audit
+          path: cefr-audit.csv
+          retention-days: 7
