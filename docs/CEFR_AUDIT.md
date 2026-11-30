@@ -32,4 +32,19 @@ Manual review of all four source pools identified broad risk areas:
 
 `tools/cefr_audit.py` compares every existing target to PCIC sections 8/9 across A1–C2, reporting literal and token-only matches separately. It never assigns an official level from absence or edits the app. Run `python3 tools/cefr_audit.py` in the repository from an internet-enabled environment. It can also use six locally obtained HTML copies, or run its built-in fixture with `--fixtures`. No inventory source text is published. Exact source mentions are not automatic CEFR classifications.
 
-Next: review the per-target output for meaning, resolve specialist terms and unmatched items, and construct stable-ID curriculum migration with previously attempted words and approvals preserved. Do not rearrange the live packs based only on token matches. No B2/C1 course or certified assessment has been added. The initial audit used manual source inspection; complete remote matching is not yet verified.
+Next: review the per-target output for meaning, resolve specialist terms and unmatched items, and construct stable-ID curriculum migration with previously attempted words and approvals preserved. Do not rearrange the live packs based only on token matches. No B2/C1 course or certified assessment has been added. The initial manual source inspection was followed by a successfully completed remote matching audit (see results below).
+
+## Verified matching run
+
+[GitHub Actions run 46508711591](https://github.com/rothstein37/Habla/actions/runs/46508711591), completed successfully on 2026-11-30. All six PCIC inventories were fetched; parser fixture and six source sanity checks passed. All 2,505 rows were processed. The CSV artifact contains the entire row-level report and is retained by GitHub for seven days. A permanent list of later-literal-mention candidates is stored beside this report.
+
+| Habla level | Rows | Earliest literal same level | Later literal mention | Earlier literal mention | Token only | No literal/token match | A0 separate literal review |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A0 | 250 | 0 | 0 | 0 | 30 | 37 | 183 |
+| A1 | 500 | 142 | 246 | 0 | 40 | 72 | 0 |
+| A2 | 755 | 44 | 415 | 24 | 65 | 207 | 0 |
+| B1 | 1000 | 35 | 378 | 10 | 78 | 499 | 0 |
+
+Later literal mentions total 1,039 (A1: 246; A2: 415; B1: 378). This is a screening result, **not a count of incorrect levels**. Examples such as estación or letra demonstrate that an earlier use embedded in a collocation, another chapter, a variant or a different sense may be missed by this strict literal matching. Modern technological terms may be missing entirely. No match does not imply a level. Results are not sufficient to automatically reassign words.
+
+Existing live vocabulary levels and packs are unchanged. Next revision requires semantic review and stable-ID migration rather than automatic reassignment based on these candidates. No official CEFR certification is asserted.

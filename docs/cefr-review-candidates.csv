@@ -1,0 +1,1040 @@
+habla_level,word,earliest_standalone_pcic_mention,decision
+A1,"la estación",B2,manual_review_required
+A1,"la manzana",A2,manual_review_required
+A1,"el tiempo",A2,manual_review_required
+A1,"el cumpleaños",A2,manual_review_required
+A1,"la mochila",A2,manual_review_required
+A1,"la palabra",B1,manual_review_required
+A1,"la frase",B1,manual_review_required
+A1,"la letra",C2,manual_review_required
+A1,"el sonido",B1,manual_review_required
+A1,"la respuesta",A2,manual_review_required
+A1,"la tarea",B2,manual_review_required
+A1,"el texto",B1,manual_review_required
+A1,"el mensaje",B1,manual_review_required
+A1,"la pantalla",B1,manual_review_required
+A1,"el teclado",B1,manual_review_required
+A1,"el ratón",B1,manual_review_required
+A1,"la batería",B1,manual_review_required
+A1,"el auricular",C1,manual_review_required
+A1,"la aplicación",C1,manual_review_required
+A1,"la red",B2,manual_review_required
+A1,"el archivo",B1,manual_review_required
+A1,"el cliente",A2,manual_review_required
+A1,"el arquitecto",A2,manual_review_required
+A1,"el artista",A2,manual_review_required
+A1,"el agricultor",A2,manual_review_required
+A1,"el matrimonio",C1,manual_review_required
+A1,"el invitado",B2,manual_review_required
+A1,"el regalo",A2,manual_review_required
+A1,"el aniversario",B1,manual_review_required
+A1,"la celebración",B2,manual_review_required
+A1,"la invitación",A2,manual_review_required
+A1,"el instrumento",C1,manual_review_required
+A1,"la guitarra",A2,manual_review_required
+A1,"la serie",B1,manual_review_required
+A1,"el baile",B1,manual_review_required
+A1,"la natación",B1,manual_review_required
+A1,"el equipo",B1,manual_review_required
+A1,"el partido",B1,manual_review_required
+A1,"la piscina",A2,manual_review_required
+A1,"el gimnasio",A2,manual_review_required
+A1,"la carrera",B1,manual_review_required
+A1,"la afición",A2,manual_review_required
+A1,"el barco",C1,manual_review_required
+A1,"la moto",B1,manual_review_required
+A1,"el camión",B1,manual_review_required
+A1,"el pasajero",B2,manual_review_required
+A1,"el asiento",B1,manual_review_required
+A1,"la parada",B1,manual_review_required
+A1,"el puente",B2,manual_review_required
+A1,"el semáforo",B1,manual_review_required
+A1,"la acera",B2,manual_review_required
+A1,"la salida de emergencia",B1,manual_review_required
+A1,"el pasillo",A2,manual_review_required
+A1,"la alfombra",B1,manual_review_required
+A1,"la cortina",B1,manual_review_required
+A1,"la manta",B1,manual_review_required
+A1,"el champú",A2,manual_review_required
+A1,"el cepillo",A2,manual_review_required
+A1,"el peine",B1,manual_review_required
+A1,"la lavadora",A2,manual_review_required
+A1,"el horno",B1,manual_review_required
+A1,"el congelador",B1,manual_review_required
+A1,"la plancha",C2,manual_review_required
+A1,"la basura",B1,manual_review_required
+A1,"la escoba",B2,manual_review_required
+A1,"el detergente",B2,manual_review_required
+A1,"el timbre",B2,manual_review_required
+A1,"el helado",B2,manual_review_required
+A1,"la piña",B1,manual_review_required
+A1,"el kiwi",B1,manual_review_required
+A1,"el ajo",A2,manual_review_required
+A1,"la berenjena",B1,manual_review_required
+A1,"la col",C1,manual_review_required
+A1,"la semilla",B2,manual_review_required
+A1,"el cordero",A2,manual_review_required
+A1,"el atún",A2,manual_review_required
+A1,"el salmón",A2,manual_review_required
+A1,"la sardina",A2,manual_review_required
+A1,"el vinagre",B1,manual_review_required
+A1,"el perejil",A2,manual_review_required
+A1,"la salsa",A2,manual_review_required
+A1,"el refresco",B2,manual_review_required
+A1,"el carrito",B1,manual_review_required
+A1,"la moneda",A2,manual_review_required
+A1,"el peso",B1,manual_review_required
+A1,"el litro",A2,manual_review_required
+A1,"el tamaño",B1,manual_review_required
+A1,"el color",A2,manual_review_required
+A1,"el cinturón",B1,manual_review_required
+A1,"la bufanda",A2,manual_review_required
+A1,"el traje",A2,manual_review_required
+A1,"la corbata",A2,manual_review_required
+A1,"el pijama",A2,manual_review_required
+A1,"el bañador",A2,manual_review_required
+A1,"el anillo",B1,manual_review_required
+A1,"la pulsera",B1,manual_review_required
+A1,"el corazón",B1,manual_review_required
+A1,"el estómago",A2,manual_review_required
+A1,"la rodilla",B1,manual_review_required
+A1,"el codo",B1,manual_review_required
+A1,"el tobillo",B1,manual_review_required
+A1,"el pecho",B1,manual_review_required
+A1,"la clínica",B1,manual_review_required
+A1,"la ambulancia",A2,manual_review_required
+A1,"la pastilla",B1,manual_review_required
+A1,"la fiebre",A2,manual_review_required
+A1,"el resfriado",B1,manual_review_required
+A1,"la alergia",A2,manual_review_required
+A1,"el descanso",B1,manual_review_required
+A1,"el sueño",A2,manual_review_required
+A1,"el hambre",A2,manual_review_required
+A1,"el miedo",B1,manual_review_required
+A1,"la alegría",B2,manual_review_required
+A1,"el amor",B1,manual_review_required
+A1,"la amistad",B1,manual_review_required
+A1,"el silencio",B1,manual_review_required
+A1,"la oscuridad",B2,manual_review_required
+A1,"el bosque",A2,manual_review_required
+A1,"el lago",B1,manual_review_required
+A1,"la arena",B1,manual_review_required
+A1,"la piedra",B1,manual_review_required
+A1,"la hierba",B1,manual_review_required
+A1,"el pez",A2,manual_review_required
+A1,"la mosca",A2,manual_review_required
+A1,"el mosquito",A2,manual_review_required
+A1,"la araña",A2,manual_review_required
+A1,"el zorro",C1,manual_review_required
+A1,"el grado",C1,manual_review_required
+A1,"la temperatura",B1,manual_review_required
+A1,"la tormenta",A2,manual_review_required
+A1,"soleado",B1,manual_review_required
+A1,"seco",A2,manual_review_required
+A1,"mojado",B1,manual_review_required
+A1,"húmedo",B1,manual_review_required
+A1,"quedarse",A2,manual_review_required
+A1,"subir",A2,manual_review_required
+A1,"traer",A2,manual_review_required
+A1,"enviar",A2,manual_review_required
+A1,"recibir",A2,manual_review_required
+A1,"buscar",B1,manual_review_required
+A1,"encontrar",B1,manual_review_required
+A1,"perder",B1,manual_review_required
+A1,"ganar",B1,manual_review_required
+A1,"llamar",A2,manual_review_required
+A1,"contestar",A2,manual_review_required
+A1,"preguntar",A2,manual_review_required
+A1,"enseñar",B1,manual_review_required
+A1,"recordar",B1,manual_review_required
+A1,"olvidar",B1,manual_review_required
+A1,"conocer",B1,manual_review_required
+A1,"mirar",A2,manual_review_required
+A1,"mostrar",B2,manual_review_required
+A1,"parar",B1,manual_review_required
+A1,"pedir",A2,manual_review_required
+A1,"necesitar",A2,manual_review_required
+A1,"reservar",A2,manual_review_required
+A1,"visitar",A2,manual_review_required
+A1,"caminar",A2,manual_review_required
+A1,"conducir",B1,manual_review_required
+A1,"dibujar",A2,manual_review_required
+A1,"limpiar",A2,manual_review_required
+A1,"lavar",A2,manual_review_required
+A1,"planchar",B1,manual_review_required
+A1,"acostarse",A2,manual_review_required
+A1,"probar",B1,manual_review_required
+A1,"preparar",B2,manual_review_required
+A1,"cortar",B1,manual_review_required
+A1,"hervir",B1,manual_review_required
+A1,"freír",B1,manual_review_required
+A1,"añadir",B2,manual_review_required
+A1,"llenar",B1,manual_review_required
+A1,"vaciar",B1,manual_review_required
+A1,"usar",B1,manual_review_required
+A1,"encender",B1,manual_review_required
+A1,"apagar",B1,manual_review_required
+A1,"arreglar",B2,manual_review_required
+A1,"tirar",B2,manual_review_required
+A1,"guardar",B1,manual_review_required
+A1,"dejar",A2,manual_review_required
+A1,"saludar",B2,manual_review_required
+A1,"llorar",B1,manual_review_required
+A1,"casarse",A2,manual_review_required
+A1,"celebrar",B2,manual_review_required
+A1,"invitar",A2,manual_review_required
+A1,"regalar",A2,manual_review_required
+A1,"felicitar",B1,manual_review_required
+A1,"la recepción",B1,manual_review_required
+A1,"ocupado",B1,manual_review_required
+A1,"libre",B1,manual_review_required
+A1,"abierto",A2,manual_review_required
+A1,"lleno",B1,manual_review_required
+A1,"vacío",B1,manual_review_required
+A1,"limpio",A2,manual_review_required
+A1,"sucio",A2,manual_review_required
+A1,"débil",B1,manual_review_required
+A1,"ancho",A2,manual_review_required
+A1,"estrecho",A2,manual_review_required
+A1,"pesado",B1,manual_review_required
+A1,"duro",B1,manual_review_required
+A1,"blando",B1,manual_review_required
+A1,"suave",B1,manual_review_required
+A1,"ruidoso",B1,manual_review_required
+A1,"tranquilo",A2,manual_review_required
+A1,"amable",A2,manual_review_required
+A1,"aburrido",A2,manual_review_required
+A1,"importante",A2,manual_review_required
+A1,"necesario",A2,manual_review_required
+A1,"imposible",B1,manual_review_required
+A1,"correcto",B1,manual_review_required
+A1,"igual",A2,manual_review_required
+A1,"especial",B1,manual_review_required
+A1,"popular",B1,manual_review_required
+A1,"seguro",B2,manual_review_required
+A1,"peligroso",C1,manual_review_required
+A1,"listo",B2,manual_review_required
+A1,"enfadado",A2,manual_review_required
+A1,"contento",A2,manual_review_required
+A1,"sorprendido",B2,manual_review_required
+A1,"preocupado",A2,manual_review_required
+A1,"enseguida",B2,manual_review_required
+A1,"ya",A2,manual_review_required
+A1,"anteayer",B1,manual_review_required
+A1,"pasado mañana",B1,manual_review_required
+A1,"desde",A2,manual_review_required
+A1,"hasta",A2,manual_review_required
+A1,"contra",C1,manual_review_required
+A1,"junto a",B1,manual_review_required
+A1,"primero",B1,manual_review_required
+A1,"anterior",B2,manual_review_required
+A1,"varios",B1,manual_review_required
+A1,"la mitad",B1,manual_review_required
+A1,"el segundo",B1,manual_review_required
+A1,"el principio",B1,manual_review_required
+A1,"el final",B1,manual_review_required
+A1,"la fecha",B1,manual_review_required
+A1,"la temporada",B2,manual_review_required
+A1,"la razón",B2,manual_review_required
+A1,"la ayuda",B1,manual_review_required
+A1,"la mentira",B2,manual_review_required
+A1,"la forma",B1,manual_review_required
+A1,"la parte",B2,manual_review_required
+A1,"el tipo",B1,manual_review_required
+A1,"la manera",B2,manual_review_required
+A1,"la noticia",B1,manual_review_required
+A1,"el periódico",B2,manual_review_required
+A1,"la portada",B2,manual_review_required
+A2,"la cámara",B2,manual_review_required
+A2,"el retraso",B1,manual_review_required
+A2,"la reserva",B1,manual_review_required
+A2,"la factura",B2,manual_review_required
+A2,"el equipaje",B1,manual_review_required
+A2,"la llegada",B1,manual_review_required
+A2,"el andén",B1,manual_review_required
+A2,"el atasco",B1,manual_review_required
+A2,"la avería",C1,manual_review_required
+A2,"el descuento",B1,manual_review_required
+A2,"el recibo",B2,manual_review_required
+A2,"la mudanza",B2,manual_review_required
+A2,"el alquiler",B1,manual_review_required
+A2,"el enchufe",B2,manual_review_required
+A2,"la contraseña",B1,manual_review_required
+A2,"la oferta",B1,manual_review_required
+A2,"el plan",B1,manual_review_required
+A2,"el cruce",B2,manual_review_required
+A2,"el paquete",B2,manual_review_required
+A2,"el documento",B1,manual_review_required
+A2,"la disponibilidad",C1,manual_review_required
+A2,"la tarifa",C1,manual_review_required
+A2,"el abono",C2,manual_review_required
+A2,"el importe",C1,manual_review_required
+A2,"la comisión",B2,manual_review_required
+A2,"el ingreso",B2,manual_review_required
+A2,"la escala",C1,manual_review_required
+A2,"el origen",B1,manual_review_required
+A2,"el itinerario",B2,manual_review_required
+A2,"la ruta",B2,manual_review_required
+A2,"el recorrido",B2,manual_review_required
+A2,"el peaje",B2,manual_review_required
+A2,"la rotonda",B2,manual_review_required
+A2,"el carril",C1,manual_review_required
+A2,"la gasolinera",B1,manual_review_required
+A2,"el maletero",B1,manual_review_required
+A2,"la grúa",B2,manual_review_required
+A2,"el motor",C1,manual_review_required
+A2,"el hostal",B1,manual_review_required
+A2,"el albergue",B2,manual_review_required
+A2,"el huésped",C1,manual_review_required
+A2,"la humedad",B1,manual_review_required
+A2,"la reparación",B2,manual_review_required
+A2,"el mantenimiento",C1,manual_review_required
+A2,"el inquilino",C1,manual_review_required
+A2,"la fianza",C2,manual_review_required
+A2,"la vivienda",B2,manual_review_required
+A2,"el trastero",C2,manual_review_required
+A2,"el ático",B2,manual_review_required
+A2,"la fachada",B2,manual_review_required
+A2,"el desagüe",C2,manual_review_required
+A2,"la electricidad",B1,manual_review_required
+A2,"el suministro",C1,manual_review_required
+A2,"el interruptor",B2,manual_review_required
+A2,"la decoración",B1,manual_review_required
+A2,"la reforma",C1,manual_review_required
+A2,"la medida",B1,manual_review_required
+A2,"la altura",B2,manual_review_required
+A2,"la longitud",B2,manual_review_required
+A2,"el volumen",B2,manual_review_required
+A2,"la porción",B2,manual_review_required
+A2,"la masa",C1,manual_review_required
+A2,"la ración",B1,manual_review_required
+A2,"el embutido",B1,manual_review_required
+A2,"el romero",B2,manual_review_required
+A2,"la avena",C2,manual_review_required
+A2,"la fibra",B1,manual_review_required
+A2,"la fecha de caducidad",C1,manual_review_required
+A2,"crudo",B1,manual_review_required
+A2,"frito",B1,manual_review_required
+A2,"picante",B1,manual_review_required
+A2,"fresco",B2,manual_review_required
+A2,"caducado",B1,manual_review_required
+A2,"picar",C1,manual_review_required
+A2,"asar",B1,manual_review_required
+A2,"cocer",B1,manual_review_required
+A2,"condimentar",B1,manual_review_required
+A2,"el tejido",C1,manual_review_required
+A2,"el algodón",B1,manual_review_required
+A2,"la seda",B1,manual_review_required
+A2,"el botón",C1,manual_review_required
+A2,"el estampado",B2,manual_review_required
+A2,"holgado",C1,manual_review_required
+A2,"de cuadros",B1,manual_review_required
+A2,"combinar",B2,manual_review_required
+A2,"el tratamiento",B2,manual_review_required
+A2,"el paciente",B1,manual_review_required
+A2,"el cirujano",B1,manual_review_required
+A2,"la urgencia",B2,manual_review_required
+A2,"la quemadura",B1,manual_review_required
+A2,"la fractura",C1,manual_review_required
+A2,"la inflamación",C1,manual_review_required
+A2,"la radiografía",B2,manual_review_required
+A2,"la inyección",B2,manual_review_required
+A2,"el termómetro",B1,manual_review_required
+A2,"el prospecto",B2,manual_review_required
+A2,"la recuperación",C2,manual_review_required
+A2,"la prevención",C1,manual_review_required
+A2,"recuperarse",C1,manual_review_required
+A2,"marearse",B2,manual_review_required
+A2,"desmayarse",C1,manual_review_required
+A2,"sano",B1,manual_review_required
+A2,"hinchado",C1,manual_review_required
+A2,"la emoción",B2,manual_review_required
+A2,"la ilusión",C1,manual_review_required
+A2,"la rabia",C1,manual_review_required
+A2,"el cariño",B2,manual_review_required
+A2,"la simpatía",C2,manual_review_required
+A2,"la amabilidad",B1,manual_review_required
+A2,"la conducta",B2,manual_review_required
+A2,"la personalidad",B2,manual_review_required
+A2,"la relación",B1,manual_review_required
+A2,"la convivencia",B2,manual_review_required
+A2,"el divorcio",B1,manual_review_required
+A2,"el compromiso",B2,manual_review_required
+A2,"el perdón",B2,manual_review_required
+A2,"el apoyo",C2,manual_review_required
+A2,"el respeto",B2,manual_review_required
+A2,"la conversación",B1,manual_review_required
+A2,"el contacto",B2,manual_review_required
+A2,"la comunicación",B2,manual_review_required
+A2,"alegrarse",B1,manual_review_required
+A2,"asustarse",B2,manual_review_required
+A2,"avergonzarse",B2,manual_review_required
+A2,"arrepentirse",C1,manual_review_required
+A2,"apoyar",B2,manual_review_required
+A2,"respetar",B1,manual_review_required
+A2,"dudar",B1,manual_review_required
+A2,"pelearse",B2,manual_review_required
+A2,"cumplir",B2,manual_review_required
+A2,"aceptar",B1,manual_review_required
+A2,"rechazar",C1,manual_review_required
+A2,"aburrirse",B1,manual_review_required
+A2,"satisfecho",B2,manual_review_required
+A2,"avergonzado",B2,manual_review_required
+A2,"educado",B1,manual_review_required
+A2,"puntual",B1,manual_review_required
+A2,"curioso",B2,manual_review_required
+A2,"creativo",B2,manual_review_required
+A2,"la infancia",B2,manual_review_required
+A2,"la adolescencia",B2,manual_review_required
+A2,"la vejez",B2,manual_review_required
+A2,"el nacimiento",B2,manual_review_required
+A2,"la formación",C2,manual_review_required
+A2,"el aprendizaje",B2,manual_review_required
+A2,"el conocimiento",B2,manual_review_required
+A2,"la práctica",B1,manual_review_required
+A2,"la corrección",B2,manual_review_required
+A2,"la gramática",B2,manual_review_required
+A2,"la comprensión",B2,manual_review_required
+A2,"la fluidez",B2,manual_review_required
+A2,"la matrícula",B1,manual_review_required
+A2,"la calificación",C1,manual_review_required
+A2,"la beca",B1,manual_review_required
+A2,"la prueba",B2,manual_review_required
+A2,"el recreo",C2,manual_review_required
+A2,"el folleto",B1,manual_review_required
+A2,"el resumen",B1,manual_review_required
+A2,"el apartado",C1,manual_review_required
+A2,"el índice",B2,manual_review_required
+A2,"repasar",B1,manual_review_required
+A2,"corregir",B1,manual_review_required
+A2,"explicar",B1,manual_review_required
+A2,"resumir",B2,manual_review_required
+A2,"comparar",B1,manual_review_required
+A2,"subrayar",B2,manual_review_required
+A2,"asistir",B2,manual_review_required
+A2,"el puesto",B2,manual_review_required
+A2,"el empleo",B2,manual_review_required
+A2,"el salario",C1,manual_review_required
+A2,"la media jornada",C1,manual_review_required
+A2,"la sucursal",C1,manual_review_required
+A2,"la plantilla",C1,manual_review_required
+A2,"el personal",B1,manual_review_required
+A2,"el candidato",B2,manual_review_required
+A2,"la vacante",B2,manual_review_required
+A2,"el despido",B2,manual_review_required
+A2,"el desempleo",B2,manual_review_required
+A2,"la baja",B1,manual_review_required
+A2,"la promoción",B2,manual_review_required
+A2,"la formación profesional",B2,manual_review_required
+A2,"la función",B2,manual_review_required
+A2,"el resultado",B1,manual_review_required
+A2,"el informe",B1,manual_review_required
+A2,"la presentación",B2,manual_review_required
+A2,"el asunto",B2,manual_review_required
+A2,"el remitente",B1,manual_review_required
+A2,"el buzón",B1,manual_review_required
+A2,"la firma",B1,manual_review_required
+A2,"la carpeta",B1,manual_review_required
+A2,"la validez",B2,manual_review_required
+A2,"la notificación",C1,manual_review_required
+A2,"el aviso",B2,manual_review_required
+A2,"contratar",B2,manual_review_required
+A2,"despedir",B1,manual_review_required
+A2,"jubilarse",B1,manual_review_required
+A2,"planificar",C2,manual_review_required
+A2,"programar",B1,manual_review_required
+A2,"entregar",B2,manual_review_required
+A2,"imprimir",B1,manual_review_required
+A2,"confirmar",B2,manual_review_required
+A2,"cancelar",B1,manual_review_required
+A2,"adelantar",B2,manual_review_required
+A2,"acudir",C1,manual_review_required
+A2,"avisar",B2,manual_review_required
+A2,"informar",B1,manual_review_required
+A2,"consultar",B1,manual_review_required
+A2,"inscribirse",B2,manual_review_required
+A2,"actualizar",C1,manual_review_required
+A2,"la venta",B1,manual_review_required
+A2,"el proveedor",C1,manual_review_required
+A2,"el pedido",B2,manual_review_required
+A2,"la mercancía",B2,manual_review_required
+A2,"la entrega",B2,manual_review_required
+A2,"el almacén",B2,manual_review_required
+A2,"la garantía",B1,manual_review_required
+A2,"el defecto",C1,manual_review_required
+A2,"la cantidad",B1,manual_review_required
+A2,"la demanda",B1,manual_review_required
+A2,"el ahorro",B2,manual_review_required
+A2,"el gasto",B2,manual_review_required
+A2,"el coste",C1,manual_review_required
+A2,"el crédito",B2,manual_review_required
+A2,"el impuesto",C1,manual_review_required
+A2,"la cuenta corriente",B2,manual_review_required
+A2,"ahorrar",B2,manual_review_required
+A2,"gastar",B1,manual_review_required
+A2,"cobrar",B2,manual_review_required
+A2,"prestar",B2,manual_review_required
+A2,"abonar",C1,manual_review_required
+A2,"negociar",B2,manual_review_required
+A2,"medir",B1,manual_review_required
+A2,"fabricar",B1,manual_review_required
+A2,"funcionar",B1,manual_review_required
+A2,"garantizar",C1,manual_review_required
+A2,"disponible",B2,manual_review_required
+A2,"urgente",B1,manual_review_required
+A2,"adecuado",C1,manual_review_required
+A2,"la localidad",C1,manual_review_required
+A2,"la zona",B1,manual_review_required
+A2,"el distrito",B1,manual_review_required
+A2,"el faro",C1,manual_review_required
+A2,"la sinagoga",B1,manual_review_required
+A2,"el paisaje",B1,manual_review_required
+A2,"la colina",B2,manual_review_required
+A2,"el acantilado",C2,manual_review_required
+A2,"la cascada",B2,manual_review_required
+A2,"la bahía",C1,manual_review_required
+A2,"el continente",B1,manual_review_required
+A2,"la especie",B2,manual_review_required
+A2,"el saco de dormir",B1,manual_review_required
+A2,"la brújula",C1,manual_review_required
+A2,"la escalada",B1,manual_review_required
+A2,"el ciclismo",B1,manual_review_required
+A2,"la competición",B1,manual_review_required
+A2,"el torneo",C1,manual_review_required
+A2,"la derrota",C1,manual_review_required
+A2,"el empate",B2,manual_review_required
+A2,"el entrenador",B1,manual_review_required
+A2,"el espectador",B1,manual_review_required
+A2,"el escenario",B1,manual_review_required
+A2,"el espectáculo",B1,manual_review_required
+A2,"el ensayo",C1,manual_review_required
+A2,"el aplauso",B2,manual_review_required
+A2,"la orquesta",B1,manual_review_required
+A2,"el coro",C1,manual_review_required
+A2,"el ritmo",B2,manual_review_required
+A2,"el argumento",B2,manual_review_required
+A2,"el personaje",B1,manual_review_required
+A2,"la escena",B2,manual_review_required
+A2,"el género",C1,manual_review_required
+A2,"el drama",B1,manual_review_required
+A2,"la aventura",B1,manual_review_required
+A2,"el poema",B1,manual_review_required
+A2,"participar",B2,manual_review_required
+A2,"entrenar",B2,manual_review_required
+A2,"interpretar",B2,manual_review_required
+A2,"actuar",B2,manual_review_required
+A2,"grabar",B2,manual_review_required
+A2,"instalar",B2,manual_review_required
+A2,"conectar",B1,manual_review_required
+A2,"la sesión",B2,manual_review_required
+A2,"el usuario",B1,manual_review_required
+A2,"el dispositivo",C2,manual_review_required
+A2,"el navegador",B1,manual_review_required
+A2,"la pestaña",B2,manual_review_required
+A2,"la identidad",C1,manual_review_required
+A2,"el altavoz",B2,manual_review_required
+A2,"la señal",B2,manual_review_required
+A2,"el fallo",B2,manual_review_required
+A2,"seleccionar",B1,manual_review_required
+A2,"pegar",B1,manual_review_required
+A2,"arrastrar",B2,manual_review_required
+A2,"desactivar",C1,manual_review_required
+A2,"prohibir",B2,manual_review_required
+A2,"privado",B1,manual_review_required
+A2,"manual",B2,manual_review_required
+A2,"la tradición",B1,manual_review_required
+A2,"el siglo",B1,manual_review_required
+A2,"la generación",B2,manual_review_required
+A2,"el pasado",B1,manual_review_required
+A2,"el presente",B1,manual_review_required
+A2,"la actualidad",C1,manual_review_required
+A2,"el reportaje",B1,manual_review_required
+A2,"el titular",B2,manual_review_required
+A2,"el comentario",B1,manual_review_required
+A2,"el debate",B1,manual_review_required
+A2,"la duda",B1,manual_review_required
+A2,"la solución",B2,manual_review_required
+A2,"la ayuda económica",B1,manual_review_required
+A2,"la asociación",B2,manual_review_required
+A2,"la campaña",B2,manual_review_required
+A2,"el evento",C2,manual_review_required
+A2,"la colaboración",B1,manual_review_required
+A2,"el avance",C1,manual_review_required
+A2,"el fracaso",C1,manual_review_required
+A2,"la meta",B2,manual_review_required
+A2,"la etapa",B2,manual_review_required
+A2,"el proceso",B2,manual_review_required
+A2,"el sistema",C1,manual_review_required
+A2,"la ley",B1,manual_review_required
+A2,"el deber",B2,manual_review_required
+A2,"el orden",B1,manual_review_required
+A2,"el ciudadano",B1,manual_review_required
+A2,"la embajada",B1,manual_review_required
+A2,"el visado",B1,manual_review_required
+A2,"la inmigración",B2,manual_review_required
+A2,"la emigración",B2,manual_review_required
+A2,"la adaptación",B2,manual_review_required
+A2,"la comunidad",B1,manual_review_required
+A2,"la participación",B2,manual_review_required
+A2,"el reciclaje",B1,manual_review_required
+A2,"la energía",B1,manual_review_required
+A2,"la inundación",B2,manual_review_required
+A2,"el terremoto",B1,manual_review_required
+A2,"la probabilidad",B2,manual_review_required
+A2,"la intensidad",C1,manual_review_required
+A2,"el aumento",B2,manual_review_required
+A2,"la subida",B1,manual_review_required
+A2,"la bajada",B1,manual_review_required
+A2,"aumentar",B1,manual_review_required
+A2,"disminuir",B1,manual_review_required
+A2,"desarrollar",B2,manual_review_required
+A2,"proteger",B1,manual_review_required
+A2,"construir",B1,manual_review_required
+A2,"reparar",C1,manual_review_required
+A2,"mantener",B2,manual_review_required
+A2,"ocurrir",B2,manual_review_required
+A2,"suceder",B2,manual_review_required
+A2,"aparecer",B2,manual_review_required
+A2,"provocar",B2,manual_review_required
+A2,"conseguir",B1,manual_review_required
+A2,"lograr",B2,manual_review_required
+A2,"resultar",B2,manual_review_required
+A2,"fracasar",B2,manual_review_required
+A2,"acertar",B2,manual_review_required
+A2,"atender",B1,manual_review_required
+A2,"comentar",B2,manual_review_required
+A2,"opinar",B2,manual_review_required
+A2,"contar",B1,manual_review_required
+A2,"mencionar",C2,manual_review_required
+A2,"señalar",B2,manual_review_required
+A2,"indicar",B2,manual_review_required
+A2,"reclamar",C1,manual_review_required
+A2,"defender",B2,manual_review_required
+A2,"acusar",C1,manual_review_required
+A2,"admitir",C1,manual_review_required
+A2,"negar",B2,manual_review_required
+A2,"comunicar",B2,manual_review_required
+A2,"fijarse en",B2,manual_review_required
+A2,"rodear",C1,manual_review_required
+A2,"empujar",B2,manual_review_required
+A2,"doblar",B2,manual_review_required
+A2,"estirar",C1,manual_review_required
+A2,"sujetar",B2,manual_review_required
+A2,"apretar",C2,manual_review_required
+A2,"levantar",B1,manual_review_required
+A2,"revisar",C1,manual_review_required
+A2,"observar",B1,manual_review_required
+A2,"crear",B1,manual_review_required
+A2,"imaginar",B1,manual_review_required
+A2,"sentir",B2,manual_review_required
+A2,"notar",C2,manual_review_required
+A2,"reconocer",C1,manual_review_required
+A2,"extraño",B1,manual_review_required
+A2,"distante",C1,manual_review_required
+A2,"habitual",C1,manual_review_required
+A2,"frecuente",B1,manual_review_required
+A2,"ocasional",C1,manual_review_required
+A2,"temporal",B2,manual_review_required
+A2,"permanente",B2,manual_review_required
+A2,"mensual",B2,manual_review_required
+A2,"diario",B1,manual_review_required
+A2,"actual",B2,manual_review_required
+A2,"sencillo",B1,manual_review_required
+A2,"eficaz",C1,manual_review_required
+A2,"exacto",B2,manual_review_required
+A2,"correctamente",C1,manual_review_required
+A2,"lentamente",B1,manual_review_required
+A2,"especialmente",B2,manual_review_required
+A2,"sinceramente",B2,manual_review_required
+A2,"por suerte",B1,manual_review_required
+A2,"en general",B1,manual_review_required
+A2,"al principio",B1,manual_review_required
+A2,"por fin",C1,manual_review_required
+A2,"poco a poco",B1,manual_review_required
+A2,"a la vez",B2,manual_review_required
+A2,"al menos",B2,manual_review_required
+A2,"por adelantado",B2,manual_review_required
+A2,"con antelación",C1,manual_review_required
+A2,"en voz alta",B1,manual_review_required
+A2,"en persona",C1,manual_review_required
+A2,"hacer una pausa",B1,manual_review_required
+A2,"echar un vistazo",B2,manual_review_required
+A2,"tomar el sol",B1,manual_review_required
+B1,"aprovechar",B2,manual_review_required
+B1,"aplazar",C1,manual_review_required
+B1,"alcanzar",C1,manual_review_required
+B1,"sugerir",B2,manual_review_required
+B1,"aclarar",C1,manual_review_required
+B1,"comprobar",C1,manual_review_required
+B1,"el plazo",B2,manual_review_required
+B1,"la confianza",C1,manual_review_required
+B1,"la oportunidad",C1,manual_review_required
+B1,"la solicitud",B2,manual_review_required
+B1,"la propuesta",B2,manual_review_required
+B1,"el acuerdo",B2,manual_review_required
+B1,"el entorno",C1,manual_review_required
+B1,"el hábito",B2,manual_review_required
+B1,"el rendimiento",C1,manual_review_required
+B1,"la incertidumbre",B2,manual_review_required
+B1,"hacer falta",C1,manual_review_required
+B1,"el malentendido",C2,manual_review_required
+B1,"abastecer",C2,manual_review_required
+B1,"abstenerse",B2,manual_review_required
+B1,"abusar",C1,manual_review_required
+B1,"acceder",C1,manual_review_required
+B1,"acelerar",B2,manual_review_required
+B1,"acoger",C1,manual_review_required
+B1,"acontecer",C2,manual_review_required
+B1,"administrar",C2,manual_review_required
+B1,"adoptar",C1,manual_review_required
+B1,"agilizar",C1,manual_review_required
+B1,"albergar",C2,manual_review_required
+B1,"aliviar",C1,manual_review_required
+B1,"allanar",C2,manual_review_required
+B1,"ampliar",B2,manual_review_required
+B1,"anticipar",C1,manual_review_required
+B1,"aportar",C1,manual_review_required
+B1,"arrancar",B2,manual_review_required
+B1,"ascender",C1,manual_review_required
+B1,"asociar",C1,manual_review_required
+B1,"asumir",C1,manual_review_required
+B1,"brindar",B2,manual_review_required
+B1,"calcular",B2,manual_review_required
+B1,"capacitar",C1,manual_review_required
+B1,"captar",C2,manual_review_required
+B1,"carecer de",C1,manual_review_required
+B1,"cautivar",C2,manual_review_required
+B1,"ceder",C2,manual_review_required
+B1,"cesar",C1,manual_review_required
+B1,"coincidir",B2,manual_review_required
+B1,"comercializar",C1,manual_review_required
+B1,"compaginar",C2,manual_review_required
+B1,"complicar",B2,manual_review_required
+B1,"concebir",C1,manual_review_required
+B1,"conceder",B2,manual_review_required
+B1,"concluir",B2,manual_review_required
+B1,"condenar",C2,manual_review_required
+B1,"conferir",C2,manual_review_required
+B1,"configurar",B2,manual_review_required
+B1,"considerar",B2,manual_review_required
+B1,"consistir en",B2,manual_review_required
+B1,"constituir",C1,manual_review_required
+B1,"contener",B2,manual_review_required
+B1,"contradecir",C1,manual_review_required
+B1,"contribuir",C2,manual_review_required
+B1,"convertir",C2,manual_review_required
+B1,"cooperar",B2,manual_review_required
+B1,"costear",C1,manual_review_required
+B1,"cuestionar",C2,manual_review_required
+B1,"curiosear",C2,manual_review_required
+B1,"debatir",B2,manual_review_required
+B1,"declarar",B2,manual_review_required
+B1,"definir",B2,manual_review_required
+B1,"delegar",C1,manual_review_required
+B1,"denunciar",B2,manual_review_required
+B1,"depositar",C2,manual_review_required
+B1,"derrotar",C1,manual_review_required
+B1,"desafiar",C1,manual_review_required
+B1,"descuidar",C2,manual_review_required
+B1,"desempeñar",C1,manual_review_required
+B1,"desfilar",C1,manual_review_required
+B1,"desmentir",C2,manual_review_required
+B1,"despejar",C2,manual_review_required
+B1,"desplegar",C2,manual_review_required
+B1,"destacar",B2,manual_review_required
+B1,"diagnosticar",B2,manual_review_required
+B1,"dificultar",C1,manual_review_required
+B1,"dimitir",C1,manual_review_required
+B1,"dirigir",B2,manual_review_required
+B1,"disculpar",C1,manual_review_required
+B1,"disparar",B2,manual_review_required
+B1,"disputar",C2,manual_review_required
+B1,"distinguir",B2,manual_review_required
+B1,"efectuar",C1,manual_review_required
+B1,"elogiar",C1,manual_review_required
+B1,"empeñarse",C2,manual_review_required
+B1,"emprender",C1,manual_review_required
+B1,"encubrir",C2,manual_review_required
+B1,"endeudarse",C1,manual_review_required
+B1,"enfatizar",C2,manual_review_required
+B1,"ensamblar",C2,manual_review_required
+B1,"entablar",C2,manual_review_required
+B1,"enumerar",C1,manual_review_required
+B1,"esbozar",C2,manual_review_required
+B1,"escasear",C1,manual_review_required
+B1,"especular",C2,manual_review_required
+B1,"estallar",C1,manual_review_required
+B1,"estimar",C2,manual_review_required
+B1,"estresarse",B2,manual_review_required
+B1,"evocar",C2,manual_review_required
+B1,"exceder",C2,manual_review_required
+B1,"excluir",C1,manual_review_required
+B1,"experimentar",C2,manual_review_required
+B1,"exponer",B2,manual_review_required
+B1,"extender",C2,manual_review_required
+B1,"financiar",C2,manual_review_required
+B1,"fraccionar",C2,manual_review_required
+B1,"fundir",C2,manual_review_required
+B1,"habilitar",C2,manual_review_required
+B1,"heredar",B2,manual_review_required
+B1,"incumplir",C2,manual_review_required
+B1,"indemnizar",C2,manual_review_required
+B1,"individualizar",C1,manual_review_required
+B1,"inducir",C1,manual_review_required
+B1,"infringir",C1,manual_review_required
+B1,"innovar",C1,manual_review_required
+B1,"insistir",B2,manual_review_required
+B1,"intercambiar",C2,manual_review_required
+B1,"intervenir",C1,manual_review_required
+B1,"investigar",B2,manual_review_required
+B1,"invocar",C2,manual_review_required
+B1,"limitar",C2,manual_review_required
+B1,"modificar",B2,manual_review_required
+B1,"multar",C2,manual_review_required
+B1,"normalizar",C1,manual_review_required
+B1,"obtener",B2,manual_review_required
+B1,"omitir",C2,manual_review_required
+B1,"operar",B2,manual_review_required
+B1,"otorgar",C1,manual_review_required
+B1,"patrocinar",C1,manual_review_required
+B1,"personalizar",C1,manual_review_required
+B1,"ponderar",C2,manual_review_required
+B1,"presenciar",C1,manual_review_required
+B1,"preservar",C1,manual_review_required
+B1,"presumir",C2,manual_review_required
+B1,"proceder",C2,manual_review_required
+B1,"promover",C1,manual_review_required
+B1,"pronosticar",C1,manual_review_required
+B1,"proponer",B2,manual_review_required
+B1,"prorrogar",C1,manual_review_required
+B1,"prosperar",C1,manual_review_required
+B1,"reanudar",C2,manual_review_required
+B1,"reciclarse",C1,manual_review_required
+B1,"rectificar",C1,manual_review_required
+B1,"recurrir a",C1,manual_review_required
+B1,"refutar",C2,manual_review_required
+B1,"reivindicar",B2,manual_review_required
+B1,"remediar",C2,manual_review_required
+B1,"representar",B2,manual_review_required
+B1,"retomar",C1,manual_review_required
+B1,"saldar",C2,manual_review_required
+B1,"separar",C1,manual_review_required
+B1,"sobrevivir",B2,manual_review_required
+B1,"sostener",C1,manual_review_required
+B1,"subsanar",C2,manual_review_required
+B1,"subsistir",C2,manual_review_required
+B1,"sufrir",B2,manual_review_required
+B1,"surgir",C1,manual_review_required
+B1,"temer",C1,manual_review_required
+B1,"tergiversar",C2,manual_review_required
+B1,"tolerar",C1,manual_review_required
+B1,"transformar",B2,manual_review_required
+B1,"transmitir",B2,manual_review_required
+B1,"ultimar",C2,manual_review_required
+B1,"amortizar",C1,manual_review_required
+B1,"avanzar",B2,manual_review_required
+B1,"bordear",C2,manual_review_required
+B1,"certificar",C1,manual_review_required
+B1,"contar con",B2,manual_review_required
+B1,"dominar",B2,manual_review_required
+B1,"fraguar",C2,manual_review_required
+B1,"incentivar",C2,manual_review_required
+B1,"invalidar",C2,manual_review_required
+B1,"lamentar",B2,manual_review_required
+B1,"meditar",C2,manual_review_required
+B1,"propagar",C1,manual_review_required
+B1,"retirar",C2,manual_review_required
+B1,"silenciar",C2,manual_review_required
+B1,"vacilar",C2,manual_review_required
+B1,"la evidencia",B2,manual_review_required
+B1,"la conclusión",B2,manual_review_required
+B1,"la premisa",C2,manual_review_required
+B1,"el razonamiento",B2,manual_review_required
+B1,"la perspectiva",B2,manual_review_required
+B1,"la réplica",C2,manual_review_required
+B1,"el consenso",C1,manual_review_required
+B1,"la subjetividad",C2,manual_review_required
+B1,"la coherencia",C1,manual_review_required
+B1,"la claridad",B2,manual_review_required
+B1,"la interpretación",B2,manual_review_required
+B1,"la proporción",B2,manual_review_required
+B1,"la proyección",C1,manual_review_required
+B1,"la estadística",B2,manual_review_required
+B1,"la evaluación",C1,manual_review_required
+B1,"la valoración",C1,manual_review_required
+B1,"la declaración",C1,manual_review_required
+B1,"la paradoja",C2,manual_review_required
+B1,"la ironía",C1,manual_review_required
+B1,"la motivación",B2,manual_review_required
+B1,"la estrategia",C2,manual_review_required
+B1,"la gestión",B2,manual_review_required
+B1,"el talento",C1,manual_review_required
+B1,"la trayectoria",C1,manual_review_required
+B1,"la eficacia",C1,manual_review_required
+B1,"la cooperación",B2,manual_review_required
+B1,"la prórroga",C2,manual_review_required
+B1,"el ascenso",B2,manual_review_required
+B1,"la inflación",C2,manual_review_required
+B1,"la renta",C1,manual_review_required
+B1,"el patrimonio",C1,manual_review_required
+B1,"el acreedor",C2,manual_review_required
+B1,"el balance",C1,manual_review_required
+B1,"el consumidor",B2,manual_review_required
+B1,"la distribución",B2,manual_review_required
+B1,"la campaña publicitaria",B2,manual_review_required
+B1,"la percepción",C1,manual_review_required
+B1,"el alcance",C1,manual_review_required
+B1,"la póliza",C2,manual_review_required
+B1,"la franquicia",C2,manual_review_required
+B1,"el fiscal",B2,manual_review_required
+B1,"el juicio",B2,manual_review_required
+B1,"la condena",C1,manual_review_required
+B1,"la víctima",B2,manual_review_required
+B1,"la normativa",C1,manual_review_required
+B1,"el diputado",B2,manual_review_required
+B1,"el electorado",B2,manual_review_required
+B1,"la oposición",C2,manual_review_required
+B1,"la exclusión",C2,manual_review_required
+B1,"la vulnerabilidad",C1,manual_review_required
+B1,"el soborno",C1,manual_review_required
+B1,"la alianza",B2,manual_review_required
+B1,"la conmemoración",C1,manual_review_required
+B1,"la migración",C2,manual_review_required
+B1,"la mortalidad",B2,manual_review_required
+B1,"la metrópoli",C2,manual_review_required
+B1,"la accesibilidad",C1,manual_review_required
+B1,"la biodiversidad",C1,manual_review_required
+B1,"la cosecha",B2,manual_review_required
+B1,"la emisión",B2,manual_review_required
+B1,"la abundancia",C1,manual_review_required
+B1,"la innovación",C1,manual_review_required
+B1,"el protocolo",C2,manual_review_required
+B1,"el olvido",B2,manual_review_required
+B1,"la narración",B2,manual_review_required
+B1,"la disciplina",C1,manual_review_required
+B1,"la creatividad",B2,manual_review_required
+B1,"la frustración",C1,manual_review_required
+B1,"el estrés",B2,manual_review_required
+B1,"el alivio",B2,manual_review_required
+B1,"la admiración",B2,manual_review_required
+B1,"los celos",C2,manual_review_required
+B1,"el rencor",C1,manual_review_required
+B1,"la tolerancia",B2,manual_review_required
+B1,"la discreción",C1,manual_review_required
+B1,"la humildad",C1,manual_review_required
+B1,"la rigidez",B2,manual_review_required
+B1,"la cobardía",B2,manual_review_required
+B1,"el egoísmo",B2,manual_review_required
+B1,"el vínculo",C2,manual_review_required
+B1,"la afinidad",C2,manual_review_required
+B1,"la aspiración",C1,manual_review_required
+B1,"la vocación",C1,manual_review_required
+B1,"la epidemia",C1,manual_review_required
+B1,"la prescripción",C2,manual_review_required
+B1,"el átomo",B2,manual_review_required
+B1,"la presión",B2,manual_review_required
+B1,"la aceleración",C1,manual_review_required
+B1,"la órbita",C1,manual_review_required
+B1,"la constelación",B2,manual_review_required
+B1,"la prosa",B2,manual_review_required
+B1,"el desenlace",C1,manual_review_required
+B1,"el antagonista",C2,manual_review_required
+B1,"la crítica",B2,manual_review_required
+B1,"la publicación",B2,manual_review_required
+B1,"la composición",C1,manual_review_required
+B1,"la originalidad",B2,manual_review_required
+B1,"la armonía",B2,manual_review_required
+B1,"accesible",C1,manual_review_required
+B1,"ambiguo",C1,manual_review_required
+B1,"arbitrario",C2,manual_review_required
+B1,"beneficioso",B2,manual_review_required
+B1,"básicamente",B2,manual_review_required
+B1,"colectivo",C1,manual_review_required
+B1,"complejo",B2,manual_review_required
+B1,"comprensible",C1,manual_review_required
+B1,"controvertido",C2,manual_review_required
+B1,"convencional",C1,manual_review_required
+B1,"cotidiano",B2,manual_review_required
+B1,"decisivo",C1,manual_review_required
+B1,"discreto",B2,manual_review_required
+B1,"duradero",C1,manual_review_required
+B1,"educativo",B2,manual_review_required
+B1,"esencial",B2,manual_review_required
+B1,"estable",B2,manual_review_required
+B1,"exclusivo",B2,manual_review_required
+B1,"extraordinario",C1,manual_review_required
+B1,"fundamental",B2,manual_review_required
+B1,"generalizado",C1,manual_review_required
+B1,"grave",B2,manual_review_required
+B1,"ideal",C1,manual_review_required
+B1,"independiente",B2,manual_review_required
+B1,"indispensable",C1,manual_review_required
+B1,"innovador",C1,manual_review_required
+B1,"inmenso",B2,manual_review_required
+B1,"insignificante",C1,manual_review_required
+B1,"integral",C2,manual_review_required
+B1,"irregular",B2,manual_review_required
+B1,"marginal",C1,manual_review_required
+B1,"minucioso",C1,manual_review_required
+B1,"notable",B2,manual_review_required
+B1,"objetivo",B2,manual_review_required
+B1,"obsoleto",C2,manual_review_required
+B1,"óptimo",C1,manual_review_required
+B1,"parcial",B2,manual_review_required
+B1,"peculiar",C1,manual_review_required
+B1,"perjudicial",B2,manual_review_required
+B1,"plausible",C2,manual_review_required
+B1,"potencial",C1,manual_review_required
+B1,"precario",C1,manual_review_required
+B1,"prematuro",C1,manual_review_required
+B1,"prescindible",C1,manual_review_required
+B1,"preventivo",C1,manual_review_required
+B1,"prolongado",C1,manual_review_required
+B1,"prudente",B2,manual_review_required
+B1,"redundante",C1,manual_review_required
+B1,"remoto",C1,manual_review_required
+B1,"respetuoso",C1,manual_review_required
+B1,"reversible",C1,manual_review_required
+B1,"robusto",C1,manual_review_required
+B1,"rutinario",B2,manual_review_required
+B1,"satisfactorio",C1,manual_review_required
+B1,"simultáneo",B2,manual_review_required
+B1,"solidario",B2,manual_review_required
+B1,"subjetivo",B2,manual_review_required
+B1,"superficial",B2,manual_review_required
+B1,"técnico",B2,manual_review_required
+B1,"teórico",C1,manual_review_required
+B1,"totalitario",B2,manual_review_required
+B1,"transversal",C2,manual_review_required
+B1,"veraz",C2,manual_review_required
+B1,"viable",C2,manual_review_required
+B1,"absoluto",C2,manual_review_required
+B1,"en particular",B2,manual_review_required
+B1,"en lo sucesivo",C2,manual_review_required
+B1,"acto seguido",C2,manual_review_required
+B1,"posteriormente",B2,manual_review_required
+B1,"simultáneamente",B2,manual_review_required
+B1,"hasta la fecha",C1,manual_review_required
+B1,"de inmediato",C2,manual_review_required
+B1,"de antemano",C1,manual_review_required
+B1,"en apariencia",C1,manual_review_required
+B1,"en gran medida",C1,manual_review_required
+B1,"en parte",B2,manual_review_required
+B1,"a través de",B2,manual_review_required
+B1,"llevar a cabo",C2,manual_review_required
+B1,"poner en práctica",C1,manual_review_required
+B1,"estar al tanto de",C1,manual_review_required
+B1,"dar lugar a",C1,manual_review_required
+B1,"valer la pena",B2,manual_review_required
+B1,"surtir efecto",C1,manual_review_required
+B1,"habitualmente",B2,manual_review_required
+B1,"esencialmente",B2,manual_review_required
+B1,"inevitablemente",B2,manual_review_required
+B1,"la categoría",B2,manual_review_required
+B1,"la aptitud",C1,manual_review_required
+B1,"la legislación",C1,manual_review_required
+B1,"la inspiración",B2,manual_review_required
+B1,"la conciencia",C1,manual_review_required
+B1,"dominante",C2,manual_review_required
+B1,"invariable",C1,manual_review_required
+B1,"riguroso",C1,manual_review_required
