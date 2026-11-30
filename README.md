@@ -1,21 +1,17 @@
-# Habla · v1.3.0
+# Habla · v1.4.0
 
-Spanish practice web app, Hebrew-first, with offline-capable built-in content. A0 means pre-A1, not a formal CEFR level.
+Hebrew-first, offline-capable Spanish practice web app. A0 is pre-A1; these are working difficulty bands, not certified CEFR syllabi.
 
-## Changes
-- Local roster: choose an existing profile by stable ID; create and rename profiles in a separate management screen. Renaming preserves progress and scores. This is not authenticated administration, and local profiles/leaderboard are still per browser/device. No credentials, personal data or API keys in the public repository.
-- 36 vocabulary packs, nine per level, five words each. Learn the words with meanings, examples and optional speech; practice only the current pack with multiple choice, listening, production, contextual completion and pictograms where suitable. Each word must be attempted before explicitly confirming readiness for the next pack. Pack position is stored per profile and level.
-- 3874 structured question variants across all levels and packs (plus generated numbers). The original bank retains 3,034 items, with its old vocabulary questions replaced by pack-based variants during practice. Only the current pack is active.
-- Local Spanish-to-Hebrew glossary with 1,080 mapped entries plus simple plural fallback. Hover or touch a displayed Spanish word. No external translation request; unknown words are labeled, not fabricated. Translations can depend on context.
-- Exact accepted answers get full credit. Other open answers use approximate 0–10 word-overlap scoring against the best matching model, with negation warning and explanations. This is not a grammatical or semantic evaluation. Free responses can be valid despite low overlap; estimated points are not counted as verified correctness.
-- Timed 5/15/30-minute automatic lessons; focused practice has no countdown. Home and Practice are distinct.
-- Study time: visible exercise time with periodic local saving, excluding background and idle time after three minutes without input; today, today plus preceding six calendar days, and all-time. Legacy saved sessions are migrated once. Not a measurement of attention; older unrecorded time cannot be recovered.
-- Same local-storage key as v1.2. No reset of existing profiles.
-- Updated offline cache/version. Speech recognition uses browser services; physical-device compatibility and offline installation must be checked.
+## Changes in v1.4
+- 2,500 distinct learning targets (words and expressions, counted after normalizing leading definite articles), 2,505 pack entries including five previously existing cross-level duplicates marked as review, 501 five-word packs. A0: 50 packs; A1: 100; A2: 151; B1/B1+: 200. Retains existing 45 rows, IDs and pack positions per level; no new cross-level duplicates. Newly added entries have Spanish/Hebrew meanings, speech/listening and active-recall variants; contextual examples and image questions are available where authored/suitable, not for every entry. Some B1 vocabulary is more advanced. No independent linguistic review.
+- 12,846 vocabulary question variants across packs, 15,569 structured question variants overall (including 2,723 non-vocabulary questions), plus generated numbers. Only the active pack is used in focused vocabulary practice. The original examples remain unchanged. Local glossary has 2,874 entries, including inflections and terms; compound expressions and every constituent word are not guaranteed to have context-sensitive translations.
+- Internal per-profile learning memory migrates prior pack attempts once. Tracks correct/incorrect/accent results, mastery stages and next-review times. Successful spaced repetitions extend the interval to 1, 3, 7, 14 or 30 days; errors reduce the stage and schedule short review. Focused practice prioritizes unpracticed and weak words within the current pack. Automatic lessons may review previously attempted due words from earlier packs; lower-level weak words are sampled much less frequently. No per-word mastery display. The memory is stored locally and can be inspected with browser developer tools; this is not server-enforced confidentiality.
+- When the active local profile is named יהונתן, the bottom navigation shows a Management tab to the left of Leaders. This is a local demonstration, NOT identity verification or secure administrator authorization. It displays local user and content totals and links to existing profile management. No personal scores or names are hard-coded in the repository other than the requested local admin display-name condition.
+- Existing local storage key, profile IDs, progress, scores, timer, microphone and feedback are preserved. Offline cache version bumped.
+- No paid AI/API or Supabase service configured. Local overlap feedback remains approximate, not semantic/grammatical AI assessment.
 
-## Validation
-JavaScript parsed. Mock DOM and storage tests checked normalized duplicate names, rename without loss, 36 packs and all choice variants, no premature advancement, exact and partial scoring, timed versus untimed practice, migration without double-counting, active/background/resumed study time, and seven-day cutoff. Static audit found local glossary entries or fallback for each Spanish word token in built-in questions and vocabulary examples. These are simulated and structural checks, not independent language review or live browser acceptance testing.
+## Checks
+Parsed JavaScript; simulated DOM/storage and clock tests across all 501 packs checked unique IDs, choice validity, all five target words, pack advancement, admin navigation visibility, migration without double-counting, review due dates, lower-level review exclusion, spaced repetition stages, persistence, and timed vs untimed practice. Tests are not live device or independent language validation. Newly appended vocabulary lacks an individually authored context sentence in most entries. Test real browser behavior after GitHub Pages deployment.
 
-## Publish
-GitHub Pages: Settings → Pages → Deploy from a branch → main / (root). Reload the published HTTPS site after deployment. No additional signup needed for local features.
-For secure admin-issued accounts and shared cross-device scores, add an authenticated backend with server-enforced permissions. No backend service has been configured.
+## Cloud
+Supabase is not connected to Habla yet. For real family accounts, create server-verified identities, role-based administrator access, row-level policies, synchronized records and offline queue/reconciliation. Never put database passwords, secret keys or service_role keys in the public client/repository. Free plan only; no external paid AI. Existing offline functionality should remain independent of backend availability. On pause, cloud login/synchronization/shared leaderboard will be unavailable until resumed, while cached/local practice can continue.

@@ -1,55 +1,67 @@
 {
-  "version": "1.3.0",
-  "bankVersion": "2026-11-27",
-  "structuredQuestions": 3874,
+  "version": "1.4.0",
+  "bankVersion": "2026-11-30",
+  "structuredQuestions": 15569,
   "levels": {
     "A2": {
-      "total": 1224,
+      "total": 4774,
       "grammar": 785,
-      "vocab": 279,
+      "vocab": 3829,
       "listening": 43,
       "writing": 59,
       "speaking": 58,
-      "vocabWords": 45,
-      "vocabPacks": 9,
-      "pictureQuestions": 5
+      "vocabWords": 755,
+      "vocabPacks": 151,
+      "pictureQuestions": 5,
+      "uniqueNewVocabulary": 752,
+      "contextQuestions": 44
     },
     "B1": {
-      "total": 1236,
+      "total": 6011,
       "grammar": 805,
-      "vocab": 274,
+      "vocab": 5049,
       "listening": 42,
       "writing": 58,
       "speaking": 57,
-      "vocabWords": 45,
-      "vocabPacks": 9,
-      "pictureQuestions": 5
+      "vocabWords": 1000,
+      "vocabPacks": 200,
+      "pictureQuestions": 5,
+      "uniqueNewVocabulary": 999,
+      "contextQuestions": 39
     },
     "A1": {
-      "total": 832,
+      "total": 3125,
       "grammar": 401,
-      "vocab": 300,
+      "vocab": 2593,
       "listening": 37,
       "writing": 47,
       "speaking": 47,
-      "vocabWords": 45,
-      "vocabPacks": 9,
-      "pictureQuestions": 15
+      "vocabWords": 500,
+      "vocabPacks": 100,
+      "pictureQuestions": 24,
+      "uniqueNewVocabulary": 499,
+      "contextQuestions": 45
     },
     "A0": {
-      "total": 582,
-      "vocab": 298,
+      "total": 1659,
+      "vocab": 1375,
       "listening": 36,
       "writing": 42,
       "speaking": 42,
       "grammar": 164,
-      "vocabWords": 45,
-      "vocabPacks": 9,
-      "pictureQuestions": 14
+      "vocabWords": 250,
+      "vocabPacks": 50,
+      "pictureQuestions": 40,
+      "uniqueNewVocabulary": 250,
+      "contextQuestions": 45
     }
   },
-  "glossaryEntries": 1080,
-  "vocabularyPacks": 36,
-  "vocabularyWords": 180,
-  "originalBankQuestions": 3034
+  "glossaryEntries": 2874,
+  "vocabularyPacks": 501,
+  "vocabularyWords": 2500,
+  "originalBankQuestions": 3034,
+  "vocabularySlots": 2505,
+  "legacyReviewDuplicates": 5,
+  "cloudConnected": false,
+  "paidAI": false
 }
