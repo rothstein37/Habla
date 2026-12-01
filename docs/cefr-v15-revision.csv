@@ -1,0 +1,1495 @@
+id,word,old_level,new_level,status,optional_enrichment
+v15-1,"ser",,A0,new,false
+v15-2,"tener",,A0,new,false
+v15-3,"venir",,A0,new,false
+v15-4,"poder",,A0,new,false
+v15-5,"haber",,A0,new,false
+v15-6,"llamarse",,A0,new,false
+v15-7,"el niño",,A0,new,false
+v15-8,"el año",,A0,new,false
+v15-13,"el país",,A0,new,false
+v15-14,"la ciudad",,A0,new,false
+v15-15,"el baño",,A0,new,false
+v15-16,"el arroz",,A0,new,false
+v15-18,"buenas tardes",,A0,new,false
+v15-19,"hasta luego",,A0,new,false
+v15-20,"lo siento",,A0,new,false
+v15-9,"sábado",,A0,new,false
+v15-10,"abril",,A0,new,false
+v15-11,"agosto",,A0,new,false
+v15-12,"blanco",,A0,new,false
+v15-17,"el queso",,A0,new,false
+a0-117,"aquel",A0,A1,reassigned,false
+a0-83,"vosotros",A0,A1,reassigned,false
+a0-149,"el novio",A0,A1,reassigned,false
+a0-176,"violeta",A0,A1,reassigned,false
+a0-190,"salado",A0,A1,reassigned,false
+a0-224,"el tenedor",A0,A1,reassigned,false
+a0-225,"el cuchillo",A0,A1,reassigned,false
+a0-236,"el calcetín",A0,A1,reassigned,false
+a0-241,"el elefante",A0,A1,reassigned,false
+a0-242,"el mono",A0,A1,reassigned,false
+a0-205,"la espalda",A0,A1,reassigned,false
+a0-204,"el diente",A0,A1,reassigned,false
+a0-212,"la zanahoria",A0,A1,reassigned,false
+a0-230,"el suelo",A0,A1,reassigned,false
+a0-238,"la gorra",A0,A1,reassigned,false
+a0-71,"andar",A0,A1,reassigned,false
+a0-73,"sentarse",A0,A1,reassigned,false
+a0-148,"la prima",A0,A1,reassigned,false
+a0-147,"el primo",A0,A1,reassigned,false
+a0-203,"el cuello",A0,A1,reassigned,false
+v15-21,"encantado",,A1,new,false
+v15-22,"el chico",,A1,new,false
+v15-23,"la chica",,A1,new,false
+v15-24,"el móvil",,A1,new,false
+v15-25,"el apellido",,A1,new,false
+v15-26,"el número de teléfono",,A1,new,false
+v15-27,"soltero",,A1,new,false
+v15-28,"casado",,A1,new,false
+v15-29,"divorciado",,A1,new,false
+v15-30,"viudo",,A1,new,false
+v15-31,"delgado",,A1,new,false
+v15-32,"gordo",,A1,new,false
+v15-33,"guapo",,A1,new,false
+v15-34,"rubio",,A1,new,false
+v15-35,"moreno",,A1,new,false
+v15-36,"la barba",,A1,new,false
+v15-37,"el bigote",,A1,new,false
+v15-38,"inteligente",,A1,new,false
+v15-39,"alegre",,A1,new,false
+v15-40,"serio",,A1,new,false
+v15-41,"trabajador",,A1,new,false
+v15-42,"el profesor",,A1,new,false
+v15-43,"el curso",,A1,new,false
+v15-44,"el correo electrónico",,A1,new,false
+v15-45,"el bolígrafo",,A1,new,false
+v15-46,"el tren",,A1,new,false
+v15-47,"el deporte",,A1,new,false
+v15-48,"el jugador",,A1,new,false
+v15-49,"el empleado",,A1,new,false
+v15-50,"el cocinero",,A1,new,false
+v15-51,"el dentista",,A1,new,false
+v15-52,"el mecánico",,A1,new,false
+v15-53,"el turista",,A1,new,false
+v15-54,"el hospital",,A1,new,false
+v15-55,"la medicina",,A1,new,false
+v15-56,"la salud",,A1,new,false
+v15-57,"la tos",,A1,new,false
+v15-58,"la esquina",,A1,new,false
+v15-59,"el ascensor",,A1,new,false
+v15-60,"el sofá",,A1,new,false
+v15-61,"el espejo",,A1,new,false
+v15-62,"la toalla",,A1,new,false
+v15-63,"la ducha",,A1,new,false
+v15-64,"la merienda",,A1,new,false
+v15-65,"el yogur",,A1,new,false
+v15-66,"el jamón",,A1,new,false
+v15-67,"la bebida",,A1,new,false
+v15-68,"la bolsa",,A1,new,false
+v15-69,"el precio",,A1,new,false
+v15-70,"la tarjeta",,A1,new,false
+v15-71,"la compra",,A1,new,false
+v15-72,"llegar",,A1,new,false
+v15-73,"bajar",,A1,new,false
+v15-74,"esperar",,A1,new,false
+v15-75,"seguir",,A1,new,false
+v15-76,"cocinar",,A1,new,false
+v15-77,"servir",,A1,new,false
+v15-78,"pasar",,A1,new,false
+v15-79,"fuerte",,A1,new,false
+v15-80,"simpático",,A1,new,false
+v15-81,"posible",,A1,new,false
+v15-82,"normal",,A1,new,false
+v15-83,"todavía",,A1,new,false
+v15-84,"casi",,A1,new,false
+v15-85,"durante",,A1,new,false
+v15-86,"las vacaciones",,A1,new,false
+v15-87,"la idea",,A1,new,false
+v15-88,"la verdad",,A1,new,false
+v15-89,"el lugar",,A1,new,false
+v15-90,"el error",,A1,new,false
+v15-91,"la gente",,A1,new,false
+v15-92,"el abuelo",,A1,new,false
+v15-93,"la tía",,A1,new,false
+v15-94,"la novia",,A1,new,false
+v15-95,"primavera",,A1,new,false
+v15-96,"otoño",,A1,new,false
+v15-97,"viejo",,A1,new,false
+v15-98,"rápido",,A1,new,false
+v15-99,"triste",,A1,new,false
+v15-100,"la boca",,A1,new,false
+v15-101,"el brazo",,A1,new,false
+v15-102,"el dedo",,A1,new,false
+v15-103,"la cebolla",,A1,new,false
+v15-104,"el limón",,A1,new,false
+v15-105,"el té",,A1,new,false
+v15-106,"el plato",,A1,new,false
+v15-107,"la botella",,A1,new,false
+v15-108,"el techo",,A1,new,false
+v15-109,"el pantalón",,A1,new,false
+v15-110,"el abrigo",,A1,new,false
+a1-74,"el auricular",A1,A2,reassigned,false
+a1-72,"el cargador",A1,A2,reassigned,false
+a1-73,"la batería",A1,A2,reassigned,false
+a1-70,"el teclado",A1,A2,reassigned,false
+a1-71,"el ratón",A1,A2,reassigned,false
+a1-78,"el archivo",A1,A2,reassigned,false
+a1-100,"el matrimonio",A1,A2,reassigned,false
+a1-109,"el aniversario",A1,A2,reassigned,false
+a1-110,"la celebración",A1,A2,reassigned,false
+a1-113,"el instrumento",A1,A2,reassigned,false
+a1-131,"la afición",A1,A2,reassigned,false
+a1-146,"la salida de emergencia",A1,A2,reassigned,false
+a1-156,"el sillón",A1,A2,reassigned,false
+a1-157,"la estantería",A1,A2,reassigned,false
+a1-158,"la alfombra",A1,A2,reassigned,false
+a1-159,"la cortina",A1,A2,reassigned,false
+a1-161,"la almohada",A1,A2,reassigned,false
+a1-162,"la manta",A1,A2,reassigned,false
+a1-163,"la sábana",A1,A2,reassigned,false
+a1-166,"el cepillo",A1,A2,reassigned,false
+a1-167,"el peine",A1,A2,reassigned,false
+a1-170,"el lavabo",A1,A2,reassigned,false
+a1-171,"la lavadora",A1,A2,reassigned,false
+a1-174,"la aspiradora",A1,A2,reassigned,false
+a1-175,"la plancha",A1,A2,reassigned,false
+a1-178,"el detergente",A1,A2,reassigned,false
+a1-179,"la esponja",A1,A2,reassigned,false
+a1-180,"el timbre",A1,A2,reassigned,false
+a1-187,"la mermelada",A1,A2,reassigned,false
+a1-194,"el albaricoque",A1,A2,reassigned,false
+a1-201,"el champiñón",A1,A2,reassigned,false
+a1-202,"la lenteja",A1,A2,reassigned,false
+a1-203,"el garbanzo",A1,A2,reassigned,false
+a1-204,"la judía",A1,A2,reassigned,false
+a1-205,"el guisante",A1,A2,reassigned,false
+a1-207,"la avellana",A1,A2,reassigned,false
+a1-208,"el cacahuete",A1,A2,reassigned,false
+a1-209,"la semilla",A1,A2,reassigned,false
+a1-210,"la ternera",A1,A2,reassigned,false
+a1-211,"el cordero",A1,A2,reassigned,false
+a1-212,"la salchicha",A1,A2,reassigned,false
+a1-215,"la sardina",A1,A2,reassigned,false
+a1-216,"la gamba",A1,A2,reassigned,false
+a1-217,"el pulpo",A1,A2,reassigned,false
+a1-218,"el vinagre",A1,A2,reassigned,false
+a1-219,"la canela",A1,A2,reassigned,false
+a1-220,"el perejil",A1,A2,reassigned,false
+a1-233,"el efectivo",A1,A2,reassigned,false
+a1-242,"el cinturón",A1,A2,reassigned,false
+a1-246,"la sudadera",A1,A2,reassigned,false
+a1-248,"el bañador",A1,A2,reassigned,false
+a1-249,"la sandalia",A1,A2,reassigned,false
+a1-250,"la zapatilla",A1,A2,reassigned,false
+a1-254,"el pendiente",A1,A2,reassigned,false
+a1-262,"la clínica",A1,A2,reassigned,false
+a1-263,"la ambulancia",A1,A2,reassigned,false
+a1-265,"la fiebre",A1,A2,reassigned,false
+a1-266,"el resfriado",A1,A2,reassigned,false
+a1-267,"la gripe",A1,A2,reassigned,false
+a1-268,"la alergia",A1,A2,reassigned,false
+a1-269,"la sangre",A1,A2,reassigned,false
+a1-276,"la amistad",A1,A2,reassigned,false
+a1-278,"la oscuridad",A1,A2,reassigned,false
+a1-285,"la floristería",A1,A2,reassigned,false
+a1-288,"la mariposa",A1,A2,reassigned,false
+a1-289,"la abeja",A1,A2,reassigned,false
+a1-291,"el mosquito",A1,A2,reassigned,false
+a1-292,"la araña",A1,A2,reassigned,false
+a1-293,"la jirafa",A1,A2,reassigned,false
+a1-294,"el lobo",A1,A2,reassigned,false
+a1-295,"el zorro",A1,A2,reassigned,false
+a1-296,"el clima",A1,A2,reassigned,false
+a1-298,"la temperatura",A1,A2,reassigned,false
+a1-299,"la tormenta",A1,A2,reassigned,false
+a1-303,"húmedo",A1,A2,reassigned,false
+a1-304,"nevar",A1,A2,reassigned,false
+a1-351,"planchar",A1,A2,reassigned,false
+a1-364,"hervir",A1,A2,reassigned,false
+a1-365,"freír",A1,A2,reassigned,false
+a1-366,"añadir",A1,A2,reassigned,false
+a1-368,"vaciar",A1,A2,reassigned,false
+a1-382,"casarse",A1,A2,reassigned,false
+a1-386,"felicitar",A1,A2,reassigned,false
+a1-391,"la frontera",A1,A2,reassigned,false
+a1-406,"estrecho",A1,A2,reassigned,false
+a1-409,"blando",A1,A2,reassigned,false
+a1-411,"ruidoso",A1,A2,reassigned,false
+a1-433,"sorprendido",A1,A2,reassigned,false
+a1-440,"anteayer",A1,A2,reassigned,false
+a1-445,"aproximadamente",A1,A2,reassigned,false
+a1-465,"ningún",A1,A2,reassigned,false
+a1-468,"varios",A1,A2,reassigned,false
+a1-469,"suficiente",A1,A2,reassigned,false
+a1-475,"la medianoche",A1,A2,reassigned,false
+a1-477,"la temporada",A1,A2,reassigned,false
+a1-483,"la mentira",A1,A2,reassigned,false
+a1-485,"la posibilidad",A1,A2,reassigned,false
+a1-486,"la diferencia",A1,A2,reassigned,false
+a1-491,"el motivo",A1,A2,reassigned,false
+a1-496,"la publicidad",A1,A2,reassigned,false
+a1-497,"la portada",A1,A2,reassigned,false
+a1-499,"la sala de espera",A1,A2,reassigned,false
+v15-111,"el estado civil",,A2,new,false
+v15-112,"el lugar de nacimiento",,A2,new,false
+v15-113,"la fecha de nacimiento",,A2,new,false
+v15-114,"oír",,A2,new,false
+v15-115,"tocar",,A2,new,false
+v15-116,"saltar",,A2,new,false
+v15-117,"coger",,A2,new,false
+v15-118,"lavarse",,A2,new,false
+v15-119,"peinarse",,A2,new,false
+v15-120,"afeitarse",,A2,new,false
+v15-121,"presentarse",,A2,new,false
+v15-122,"nacer",,A2,new,false
+v15-123,"morir",,A2,new,false
+v15-124,"odiar",,A2,new,false
+v15-125,"encantar",,A2,new,false
+v15-126,"agradable",,A2,new,false
+v15-127,"reservado",,A2,new,false
+v15-128,"el dolor de cabeza",,A2,new,false
+v15-129,"el destino",,A2,new,false
+v15-130,"el trayecto",,A2,new,false
+v15-131,"el aparcamiento",,A2,new,false
+v15-132,"el tráfico",,A2,new,false
+v15-133,"la velocidad",,A2,new,false
+v15-134,"la calefacción",,A2,new,false
+v15-135,"la instalación",,A2,new,false
+v15-136,"la limpieza",,A2,new,false
+v15-137,"el propietario",,A2,new,false
+v15-138,"el patio",,A2,new,false
+v15-139,"la bombilla",,A2,new,false
+v15-140,"el mueble",,A2,new,false
+v15-141,"la herramienta",,A2,new,false
+v15-142,"el sabor",,A2,new,false
+v15-143,"el ingrediente",,A2,new,false
+v15-144,"el entrante",,A2,new,false
+v15-145,"el bufé",,A2,new,false
+v15-146,"la pechuga",,A2,new,false
+v15-147,"la especia",,A2,new,false
+v15-148,"la levadura",,A2,new,false
+v15-149,"el trigo",,A2,new,false
+v15-150,"la grasa",,A2,new,false
+v15-151,"la etiqueta",,A2,new,false
+v15-152,"la dieta",,A2,new,false
+v15-153,"el apetito",,A2,new,false
+v15-154,"cocido",,A2,new,false
+v15-155,"asado",,A2,new,false
+v15-156,"amargo",,A2,new,false
+v15-157,"maduro",,A2,new,false
+v15-158,"congelado",,A2,new,false
+v15-159,"casero",,A2,new,false
+v15-160,"vegano",,A2,new,false
+v15-161,"sin azúcar",,A2,new,false
+v15-162,"para llevar",,A2,new,false
+v15-163,"calentar",,A2,new,false
+v15-164,"congelar",,A2,new,false
+v15-165,"repartir",,A2,new,false
+v15-166,"hacer la compra",,A2,new,false
+v15-167,"la prenda",,A2,new,false
+v15-168,"la lana",,A2,new,false
+v15-169,"el cuero",,A2,new,false
+v15-170,"la cremallera",,A2,new,false
+v15-171,"la costura",,A2,new,false
+v15-172,"la joya",,A2,new,false
+v15-173,"de rayas",,A2,new,false
+v15-174,"liso",,A2,new,false
+v15-175,"quedar bien",,A2,new,false
+v15-176,"quitarse",,A2,new,false
+v15-177,"el síntoma",,A2,new,false
+v15-178,"el especialista",,A2,new,false
+v15-179,"la lesión",,A2,new,false
+v15-180,"el mareo",,A2,new,false
+v15-181,"el vómito",,A2,new,false
+v15-182,"el pulso",,A2,new,false
+v15-183,"la vacuna",,A2,new,false
+v15-184,"la venda",,A2,new,false
+v15-185,"el medicamento",,A2,new,false
+v15-186,"respirar",,A2,new,false
+v15-187,"curar",,A2,new,false
+v15-188,"empeorar",,A2,new,false
+v15-189,"caerse",,A2,new,false
+v15-190,"enfermar",,A2,new,false
+v15-191,"agotado",,A2,new,false
+v15-192,"el centro de salud",,A2,new,false
+v15-193,"la sensación",,A2,new,false
+v15-194,"el orgullo",,A2,new,false
+v15-195,"el enfado",,A2,new,false
+v15-196,"el carácter",,A2,new,false
+v15-197,"la disculpa",,A2,new,false
+v15-198,"enfadarse",,A2,new,false
+v15-199,"tranquilizarse",,A2,new,false
+v15-200,"disculparse",,A2,new,false
+v15-201,"confiar",,A2,new,false
+v15-202,"prometer",,A2,new,false
+v15-203,"agradecer",,A2,new,false
+v15-204,"divertirse",,A2,new,false
+v15-205,"orgulloso",,A2,new,false
+v15-206,"celoso",,A2,new,false
+v15-207,"mentiroso",,A2,new,false
+v15-208,"maleducado",,A2,new,false
+v15-209,"optimista",,A2,new,false
+v15-210,"la habilidad",,A2,new,false
+v15-211,"el repaso",,A2,new,false
+v15-212,"la pronunciación",,A2,new,false
+v15-213,"el vocabulario",,A2,new,false
+v15-214,"la asignatura",,A2,new,false
+v15-215,"el aula",,A2,new,false
+v15-216,"la nota",,A2,new,false
+a1-173,"el congelador",A1,B1,reassigned,false
+a1-255,"el corazón",A1,B1,reassigned,false
+a1-257,"la rodilla",A1,B1,reassigned,false
+a1-258,"el hombro",A1,B1,reassigned,false
+a1-259,"el codo",A1,B1,reassigned,false
+a1-260,"el tobillo",A1,B1,reassigned,false
+a1-261,"el pecho",A1,B1,reassigned,false
+a2-46,"la disponibilidad",A2,B1,reassigned,false
+a2-47,"la tarifa",A2,B1,reassigned,false
+a2-48,"el abono",A2,B1,reassigned,false
+a2-50,"el importe",A2,B1,reassigned,false
+a2-51,"la comisión",A2,B1,reassigned,false
+a2-53,"el ingreso",A2,B1,reassigned,false
+a2-54,"la retirada",A2,B1,reassigned,false
+a2-55,"el suplemento",A2,B1,reassigned,false
+a2-58,"el embarque",A2,B1,reassigned,false
+a2-59,"la escala",A2,B1,reassigned,false
+a2-61,"el itinerario",A2,B1,reassigned,false
+a2-64,"el peaje",A2,B1,reassigned,false
+a2-65,"la rotonda",A2,B1,reassigned,false
+a2-66,"el carril",A2,B1,reassigned,false
+a2-69,"el maletero",A2,B1,reassigned,false
+a2-75,"el neumático",A2,B1,reassigned,false
+a2-77,"el alojamiento rural",A2,B1,reassigned,false
+a2-79,"el albergue",A2,B1,reassigned,false
+a2-80,"el huésped",A2,B1,reassigned,false
+a2-85,"la ventilación",A2,B1,reassigned,false
+a2-86,"la humedad",A2,B1,reassigned,false
+a2-88,"el mantenimiento",A2,B1,reassigned,false
+a2-90,"el inquilino",A2,B1,reassigned,false
+a2-91,"la fianza",A2,B1,reassigned,false
+a2-95,"el trastero",A2,B1,reassigned,false
+a2-98,"la fachada",A2,B1,reassigned,false
+a2-99,"la tubería",A2,B1,reassigned,false
+a2-100,"el desagüe",A2,B1,reassigned,false
+a2-102,"el suministro",A2,B1,reassigned,false
+a2-107,"la reforma",A2,B1,reassigned,false
+a2-113,"la longitud",A2,B1,reassigned,false
+a2-117,"la porción",A2,B1,reassigned,false
+a2-121,"la guarnición",A2,B1,reassigned,false
+a2-123,"la ración",A2,B1,reassigned,false
+a2-124,"el embutido",A2,B1,reassigned,false
+a2-132,"la proteína",A2,B1,reassigned,false
+a2-133,"la fibra",A2,B1,reassigned,false
+a2-137,"la intolerancia",A2,B1,reassigned,false
+a2-143,"caducado",A2,B1,reassigned,false
+a2-151,"condimentar",A2,B1,reassigned,false
+a2-157,"el tejido",A2,B1,reassigned,false
+a2-163,"el estampado",A2,B1,reassigned,false
+a2-164,"el calzado",A2,B1,reassigned,false
+a2-166,"holgado",A2,B1,reassigned,false
+a2-172,"el tratamiento",A2,B1,reassigned,false
+a2-175,"el cirujano",A2,B1,reassigned,false
+a2-177,"la quemadura",A2,B1,reassigned,false
+a2-178,"la fractura",A2,B1,reassigned,false
+a2-180,"la inflamación",A2,B1,reassigned,false
+a2-181,"la náusea",A2,B1,reassigned,false
+a2-182,"la diarrea",A2,B1,reassigned,false
+a2-183,"el estreñimiento",A2,B1,reassigned,false
+a2-184,"el insomnio",A2,B1,reassigned,false
+a2-185,"la tensión arterial",A2,B1,reassigned,false
+a2-187,"el latido",A2,B1,reassigned,false
+a2-188,"la radiografía",A2,B1,reassigned,false
+a2-189,"la inyección",A2,B1,reassigned,false
+a2-192,"la dosis",A2,B1,reassigned,false
+a2-193,"el prospecto",A2,B1,reassigned,false
+a2-195,"la prevención",A2,B1,reassigned,false
+a2-203,"desmayarse",A2,B1,reassigned,false
+a2-215,"la vergüenza",A2,B1,reassigned,false
+a2-217,"la ilusión",A2,B1,reassigned,false
+a2-218,"la decepción",A2,B1,reassigned,false
+a2-219,"la rabia",A2,B1,reassigned,false
+a2-224,"la empatía",A2,B1,reassigned,false
+a2-226,"la conducta",A2,B1,reassigned,false
+a2-231,"la convivencia",A2,B1,reassigned,false
+a2-233,"el compromiso",A2,B1,reassigned,false
+a2-247,"arrepentirse",A2,B1,reassigned,false
+a2-284,"la adolescencia",A2,B1,reassigned,false
+a2-285,"la adultez",A2,B1,reassigned,false
+a2-286,"la vejez",A2,B1,reassigned,false
+a2-289,"la formación",A2,B1,reassigned,false
+a2-290,"el aprendizaje",A2,B1,reassigned,false
+a2-295,"la ortografía",A2,B1,reassigned,false
+a2-296,"la gramática",A2,B1,reassigned,false
+a2-299,"la fluidez",A2,B1,reassigned,false
+a2-300,"la matrícula",A2,B1,reassigned,false
+a2-301,"la calificación",A2,B1,reassigned,false
+a2-303,"la beca",A2,B1,reassigned,false
+a2-308,"el folleto",A2,B1,reassigned,false
+a2-311,"el apartado",A2,B1,reassigned,false
+a2-321,"subrayar",A2,B1,reassigned,false
+a2-324,"graduarse",A2,B1,reassigned,false
+a2-329,"la jornada completa",A2,B1,reassigned,false
+a2-330,"la media jornada",A2,B1,reassigned,false
+a2-331,"las horas extra",A2,B1,reassigned,false
+a2-334,"la sucursal",A2,B1,reassigned,false
+a2-335,"la plantilla",A2,B1,reassigned,false
+a2-337,"el supervisor",A2,B1,reassigned,false
+a2-341,"la vacante",A2,B1,reassigned,false
+a2-342,"el requisito",A2,B1,reassigned,false
+a2-344,"la renuncia",A2,B1,reassigned,false
+a2-345,"el desempleo",A2,B1,reassigned,false
+a2-346,"el paro",A2,B1,reassigned,false
+a2-348,"la promoción",A2,B1,reassigned,false
+a2-349,"la formación profesional",A2,B1,reassigned,false
+a2-350,"la obligación",A2,B1,reassigned,false
+a2-351,"la función",A2,B1,reassigned,false
+a2-358,"el remitente",A2,B1,reassigned,false
+a2-363,"la documentación",A2,B1,reassigned,false
+a2-364,"el trámite",A2,B1,reassigned,false
+a2-365,"el registro",A2,B1,reassigned,false
+a2-366,"la inscripción",A2,B1,reassigned,false
+a2-368,"la autorización",A2,B1,reassigned,false
+a2-369,"la validez",A2,B1,reassigned,false
+a2-371,"la notificación",A2,B1,reassigned,false
+a2-375,"jubilarse",A2,B1,reassigned,false
+a2-376,"postularse",A2,B1,reassigned,false
+a2-377,"planificar",A2,B1,reassigned,false
+a2-392,"inscribirse",A2,B1,reassigned,false
+a2-395,"el proveedor",A2,B1,reassigned,false
+a2-397,"la mercancía",A2,B1,reassigned,false
+a2-400,"la garantía",A2,B1,reassigned,false
+a2-401,"el defecto",A2,B1,reassigned,false
+a2-402,"la reclamación",A2,B1,reassigned,false
+a2-405,"la demanda",A2,B1,reassigned,false
+a2-410,"la deuda",A2,B1,reassigned,false
+a2-411,"el crédito",A2,B1,reassigned,false
+a2-413,"el impuesto",A2,B1,reassigned,false
+a2-414,"el pago a plazos",A2,B1,reassigned,false
+a2-416,"el extracto bancario",A2,B1,reassigned,false
+a2-421,"abonar",A2,B1,reassigned,false
+a2-422,"reembolsar",A2,B1,reassigned,false
+a2-423,"negociar",A2,B1,reassigned,false
+a2-434,"rentable",A2,B1,reassigned,false
+a2-441,"el distrito",A2,B1,reassigned,false
+a2-442,"el ayuntamiento",A2,B1,reassigned,false
+a2-453,"el acantilado",A2,B1,reassigned,false
+a2-460,"la flora",A2,B1,reassigned,false
+a2-461,"la especie",A2,B1,reassigned,false
+a2-462,"la conservación",A2,B1,reassigned,false
+a2-464,"la artesanía",A2,B1,reassigned,false
+a2-473,"la derrota",A2,B1,reassigned,false
+a2-474,"el empate",A2,B1,reassigned,false
+a2-476,"el espectador",A2,B1,reassigned,false
+a2-479,"el ensayo",A2,B1,reassigned,false
+a2-485,"el argumento",A2,B1,reassigned,false
+a2-488,"el género",A2,B1,reassigned,false
+a2-497,"interpretar",A2,B1,reassigned,false
+a2-507,"la privacidad",A2,B1,reassigned,false
+a2-508,"la configuración",A2,B1,reassigned,false
+a2-514,"el almacenamiento",A2,B1,reassigned,false
+a2-515,"la copia de seguridad",A2,B1,reassigned,false
+a2-518,"la verificación",A2,B1,reassigned,false
+a2-519,"la identidad",A2,B1,reassigned,false
+a2-541,"incompatible",A2,B1,reassigned,false
+a2-552,"la actualidad",A2,B1,reassigned,false
+a2-554,"el reportaje",A2,B1,reassigned,false
+a2-555,"el titular",A2,B1,reassigned,false
+a2-557,"el debate",A2,B1,reassigned,false
+a2-566,"la donación",A2,B1,reassigned,false
+a2-567,"la asociación",A2,B1,reassigned,false
+a2-569,"la iniciativa",A2,B1,reassigned,false
+a2-573,"la colaboración",A2,B1,reassigned,false
+a2-574,"el crecimiento económico",A2,B1,reassigned,false
+a2-577,"el desafío",A2,B1,reassigned,false
+a2-580,"la etapa",A2,B1,reassigned,false
+a2-581,"el proceso",A2,B1,reassigned,false
+a2-584,"el deber",A2,B1,reassigned,false
+a2-591,"las elecciones",A2,B1,reassigned,false
+a2-594,"el visado",A2,B1,reassigned,false
+a2-595,"la residencia",A2,B1,reassigned,false
+a2-596,"la inmigración",A2,B1,reassigned,false
+a2-597,"la emigración",A2,B1,reassigned,false
+a2-598,"la adaptación",A2,B1,reassigned,false
+a2-600,"la sociedad",A2,B1,reassigned,false
+a2-601,"la participación",A2,B1,reassigned,false
+a2-602,"el medio ambiente",A2,B1,reassigned,false
+a2-603,"el reciclaje",A2,B1,reassigned,false
+a2-604,"el residuo",A2,B1,reassigned,false
+a2-606,"el calentamiento global",A2,B1,reassigned,false
+a2-607,"la inundación",A2,B1,reassigned,false
+a2-608,"el terremoto",A2,B1,reassigned,false
+a2-612,"la probabilidad",A2,B1,reassigned,false
+a2-613,"la intensidad",A2,B1,reassigned,false
+a2-620,"disminuir",A2,B1,reassigned,false
+a2-625,"desperdiciar",A2,B1,reassigned,false
+a2-633,"influir",A2,B1,reassigned,false
+a2-634,"afectar",A2,B1,reassigned,false
+a2-635,"provocar",A2,B1,reassigned,false
+a2-639,"fracasar",A2,B1,reassigned,false
+a2-640,"enfrentarse",A2,B1,reassigned,false
+a2-654,"reclamar",A2,B1,reassigned,false
+a2-656,"acusar",A2,B1,reassigned,false
+a2-657,"admitir",A2,B1,reassigned,false
+a2-660,"acordar",A2,B1,reassigned,false
+a2-664,"fijarse en",A2,B1,reassigned,false
+a2-668,"alcanzar a ver",A2,B1,reassigned,false
+a2-673,"sujetar",A2,B1,reassigned,false
+a2-677,"trasladar",A2,B1,reassigned,false
+a2-691,"afortunado",A2,B1,reassigned,false
+a2-694,"ocasional",A2,B1,reassigned,false
+a2-696,"permanente",A2,B1,reassigned,false
+a2-703,"eficaz",A2,B1,reassigned,false
+a2-711,"lamentablemente",A2,B1,reassigned,false
+a2-729,"tan pronto como",A2,B1,reassigned,false
+a2-735,"con antelación",A2,B1,reassigned,false
+a2-751,"estar a punto de",A2,B1,reassigned,false
+v15-217,"el músculo",,B1,new,false
+v15-218,"el hueso",,B1,new,false
+v15-219,"la piel",,B1,new,false
+v15-220,"el pulmón",,B1,new,false
+v15-221,"la cintura",,B1,new,false
+v15-222,"la barriga",,B1,new,false
+v15-223,"la mirada",,B1,new,false
+v15-224,"la postura corporal",,B1,new,false
+v15-225,"parecerse a",,B1,new,false
+v15-226,"abrazar",,B1,new,false
+v15-227,"besar",,B1,new,false
+v15-228,"oler",,B1,new,false
+v15-229,"estar embarazada",,B1,new,false
+v15-230,"tener sentido del humor",,B1,new,false
+v15-231,"sincero",,B1,new,false
+v15-232,"vago",,B1,new,false
+v15-233,"travieso",,B1,new,false
+v15-234,"hablador",,B1,new,false
+v15-235,"inseguro",,B1,new,false
+v15-236,"conservador",,B1,new,false
+v15-237,"el comportamiento",,B1,new,false
+v15-238,"el malestar",,B1,new,false
+v15-239,"la despedida",,B1,new,false
+v15-240,"la recomendación",,B1,new,false
+v15-241,"el inconveniente",,B1,new,false
+v15-242,"la prioridad",,B1,new,false
+v15-243,"la investigación",,B1,new,false
+v15-244,"la definición",,B1,new,false
+v15-245,"el descubrimiento",,B1,new,false
+v15-246,"la administración",,B1,new,false
+v15-247,"la experiencia laboral",,B1,new,false
+v15-248,"la carga de trabajo",,B1,new,false
+v15-249,"el compañerismo",,B1,new,false
+v15-250,"la negociación",,B1,new,false
+v15-251,"la economía",,B1,new,false
+v15-252,"el coste de vida",,B1,new,false
+v15-253,"el nivel de vida",,B1,new,false
+v15-254,"la inversión",,B1,new,false
+v15-255,"la reputación",,B1,new,false
+v15-256,"el impacto",,B1,new,false
+v15-257,"el tribunal",,B1,new,false
+v15-258,"el juez",,B1,new,false
+v15-259,"la sentencia",,B1,new,false
+v15-260,"el delito",,B1,new,false
+v15-261,"la pena",,B1,new,false
+v15-262,"la detención",,B1,new,false
+v15-263,"la prisión",,B1,new,false
+v15-264,"la defensa",,B1,new,false
+v15-265,"el testigo",,B1,new,false
+v15-266,"el representante",,B1,new,false
+v15-267,"la minoría",,B1,new,false
+v15-268,"la democracia",,B1,new,false
+v15-269,"la dictadura",,B1,new,false
+v15-270,"la independencia",,B1,new,false
+v15-271,"la discriminación",,B1,new,false
+v15-272,"la diversidad",,B1,new,false
+v15-273,"la riqueza",,B1,new,false
+v15-274,"la solidaridad",,B1,new,false
+v15-275,"el voluntariado",,B1,new,false
+v15-276,"la institución",,B1,new,false
+v15-277,"el procedimiento",,B1,new,false
+v15-278,"la corrupción",,B1,new,false
+v15-279,"el fraude",,B1,new,false
+v15-280,"el refugio",,B1,new,false
+v15-281,"la identidad cultural",,B1,new,false
+v15-282,"el cambio climático",,B1,new,false
+v15-283,"la inteligencia artificial",,B1,new,false
+v15-284,"la base de datos",,B1,new,false
+v15-285,"el servidor",,B1,new,false
+v15-286,"la interfaz",,B1,new,false
+v15-287,"el error de sistema",,B1,new,false
+v15-288,"la protección de datos",,B1,new,false
+v15-289,"la distracción",,B1,new,false
+v15-290,"la expresión oral",,B1,new,false
+v15-291,"la comprensión auditiva",,B1,new,false
+v15-292,"la expresión escrita",,B1,new,false
+v15-293,"el sinónimo",,B1,new,false
+v15-294,"la descripción",,B1,new,false
+v15-295,"la curiosidad",,B1,new,false
+v15-296,"la imaginación",,B1,new,false
+v15-297,"la inseguridad",,B1,new,false
+v15-298,"la ansiedad",,B1,new,false
+v15-299,"la satisfacción",,B1,new,false
+v15-300,"la esperanza",,B1,new,false
+v15-301,"la envidia",,B1,new,false
+v15-302,"la sinceridad",,B1,new,false
+v15-303,"la valentía",,B1,new,false
+v15-304,"la generosidad",,B1,new,false
+v15-305,"la bondad",,B1,new,false
+v15-306,"la expectativa",,B1,new,false
+v15-307,"la ambición",,B1,new,false
+v15-308,"la nutrición",,B1,new,false
+v15-309,"la pandemia",,B1,new,false
+v15-310,"el laboratorio",,B1,new,false
+v15-311,"la fuerza",,B1,new,false
+v15-312,"el movimiento",,B1,new,false
+v15-313,"la evolución",,B1,new,false
+v15-314,"el planeta",,B1,new,false
+v15-315,"el satélite",,B1,new,false
+v15-316,"el horizonte",,B1,new,false
+v15-317,"la ficción",,B1,new,false
+v15-318,"la poesía",,B1,new,false
+v15-319,"el relato",,B1,new,false
+v15-320,"la trama",,B1,new,false
+v15-321,"la reseña",,B1,new,false
+v15-322,"la edición",,B1,new,false
+v15-323,"la ilustración",,B1,new,false
+v15-324,"la obra maestra",,B1,new,false
+v15-325,"el mural",,B1,new,false
+v15-326,"el guion",,B1,new,false
+v15-327,"la banda sonora",,B1,new,false
+v15-328,"la opinión pública",,B1,new,false
+v15-329,"la moral",,B1,new,false
+v15-330,"la dignidad",,B1,new,false
+v15-331,"capaz",,B1,new,false
+v15-332,"coherente",,B1,new,false
+v15-333,"comercial",,B1,new,false
+v15-334,"concreto",,B1,new,false
+v15-335,"consciente",,B1,new,false
+v15-336,"convincente",,B1,new,false
+v15-337,"delicado",,B1,new,false
+v15-338,"directo",,B1,new,false
+v15-339,"dispuesto",,B1,new,false
+v15-340,"ecológico",,B1,new,false
+v15-341,"eficiente",,B1,new,false
+v15-342,"equilibrado",,B1,new,false
+v15-343,"externo",,B1,new,false
+v15-344,"formal",,B1,new,false
+v15-345,"injusto",,B1,new,false
+v15-346,"inmediato",,B1,new,false
+v15-347,"intenso",,B1,new,false
+v15-348,"lógico",,B1,new,false
+v15-349,"obligatorio",,B1,new,false
+v15-350,"opcional",,B1,new,false
+v15-351,"ordenado",,B1,new,false
+v15-352,"razonable",,B1,new,false
+v15-353,"resistente",,B1,new,false
+v15-354,"saludable",,B1,new,false
+v15-355,"secundario",,B1,new,false
+v15-356,"significativo",,B1,new,false
+v15-357,"tolerante",,B1,new,false
+v15-358,"por si",,B1,new,false
+v15-359,"ya que",,B1,new,false
+v15-360,"por otra parte",,B1,new,false
+v15-361,"por otro lado",,B1,new,false
+v15-362,"en resumen",,B1,new,false
+v15-363,"en segundo lugar",,B1,new,false
+v15-364,"ante todo",,B1,new,false
+v15-365,"a continuación",,B1,new,false
+v15-366,"en la actualidad",,B1,new,false
+v15-367,"de momento",,B1,new,false
+v15-368,"por completo",,B1,new,false
+v15-369,"respecto a",,B1,new,false
+v15-370,"en comparación con",,B1,new,false
+v15-371,"a cambio de",,B1,new,false
+v15-372,"por medio de",,B1,new,false
+v15-373,"poner en marcha",,B1,new,false
+v15-374,"hacer frente a",,B1,new,false
+v15-375,"dar a conocer",,B1,new,false
+v15-376,"perder de vista",,B1,new,false
+v15-377,"tener que ver con",,B1,new,false
+v15-378,"hacerse cargo de",,B1,new,false
+v15-379,"llegar a un acuerdo",,B1,new,false
+v15-380,"resolver una duda",,B1,new,false
+v15-381,"ampliar horizontes",,B1,new,false
+v15-382,"periódicamente",,B1,new,false
+v15-383,"precisamente",,B1,new,false
+v15-384,"parcialmente",,B1,new,false
+v15-385,"respectivamente",,B1,new,false
+v15-386,"afrontar",,B1,new,false
+v15-387,"agrupar",,B1,new,false
+v15-388,"adquirir",,B1,new,false
+v15-389,"acumular",,B1,new,false
+v15-390,"alterar",,B1,new,false
+v15-391,"analizar",,B1,new,false
+v15-392,"arriesgar",,B1,new,false
+v15-393,"aspirar",,B1,new,false
+v15-394,"cargar",,B1,new,false
+v15-395,"colaborar",,B1,new,false
+v15-396,"comportarse",,B1,new,false
+v15-397,"comprometerse",,B1,new,false
+v15-398,"conformarse",,B1,new,false
+v15-399,"confundir",,B1,new,false
+v15-400,"convencer",,B1,new,false
+v15-401,"coordinar",,B1,new,false
+v15-402,"cultivar",,B1,new,false
+v15-403,"debilitar",,B1,new,false
+v15-404,"deducir",,B1,new,false
+v15-405,"descontar",,B1,new,false
+v15-406,"despachar",,B1,new,false
+v15-407,"desplazar",,B1,new,false
+v15-408,"detectar",,B1,new,false
+v15-409,"detener",,B1,new,false
+v15-410,"difundir",,B1,new,false
+v15-411,"diseñar",,B1,new,false
+v15-412,"duplicar",,B1,new,false
+v15-413,"ejercer",,B1,new,false
+v15-414,"eliminar",,B1,new,false
+v15-415,"embarcar",,B1,new,false
+v15-416,"emitir",,B1,new,false
+v15-417,"engañar",,B1,new,false
+v15-418,"entretener",,B1,new,false
+v15-419,"equilibrar",,B1,new,false
+v15-420,"especificar",,B1,new,false
+v15-421,"establecer",,B1,new,false
+v15-422,"estrenar",,B1,new,false
+v15-423,"evaluar",,B1,new,false
+v15-424,"exagerar",,B1,new,false
+v15-425,"exigir",,B1,new,false
+v15-426,"facilitar",,B1,new,false
+v15-427,"favorecer",,B1,new,false
+v15-428,"fomentar",,B1,new,false
+v15-429,"fortalecer",,B1,new,false
+v15-430,"fundar",,B1,new,false
+v15-431,"gestionar",,B1,new,false
+v15-432,"guiar",,B1,new,false
+v15-433,"hallar",,B1,new,false
+v15-434,"honrar",,B1,new,false
+v15-435,"ignorar",,B1,new,false
+v15-436,"impedir",,B1,new,false
+v15-437,"implicar",,B1,new,false
+v15-438,"impulsar",,B1,new,false
+v15-439,"incorporar",,B1,new,false
+v15-440,"independizarse",,B1,new,false
+v15-441,"iniciar",,B1,new,false
+v15-442,"introducir",,B1,new,false
+v15-443,"involucrar",,B1,new,false
+v15-444,"liderar",,B1,new,false
+v15-445,"manipular",,B1,new,false
+v15-446,"nombrar",,B1,new,false
+v15-447,"obligar",,B1,new,false
+v15-448,"ocuparse de",,B1,new,false
+v15-449,"oponerse",,B1,new,false
+v15-450,"orientar",,B1,new,false
+v15-451,"paralizar",,B1,new,false
+v15-452,"plantear",,B1,new,false
+v15-453,"predecir",,B1,new,false
+v15-454,"presionar",,B1,new,false
+v15-455,"prevenir",,B1,new,false
+v15-456,"prolongar",,B1,new,false
+v15-457,"proporcionar",,B1,new,false
+v15-458,"protegerse",,B1,new,false
+v15-459,"recortar",,B1,new,false
+v15-460,"redactar",,B1,new,false
+v15-461,"reemplazar",,B1,new,false
+v15-462,"reflexionar",,B1,new,false
+v15-463,"relatar",,B1,new,false
+v15-464,"reproducir",,B1,new,false
+v15-465,"resaltar",,B1,new,false
+v15-466,"retener",,B1,new,false
+v15-467,"revelar",,B1,new,false
+v15-468,"significar",,B1,new,false
+v15-469,"simplificar",,B1,new,false
+v15-470,"sobresalir",,B1,new,false
+v15-471,"sustituir",,B1,new,false
+v15-472,"tardar",,B1,new,false
+v15-473,"triunfar",,B1,new,false
+v15-474,"valorar",,B1,new,false
+v15-475,"variar",,B1,new,false
+v15-476,"vencer",,B1,new,false
+v15-477,"verificar",,B1,new,false
+v15-478,"aterrizar",,B1,new,false
+v15-479,"bastar",,B1,new,false
+v15-480,"convivir",,B1,new,false
+v15-481,"desmontar",,B1,new,false
+v15-482,"encontrarse con",,B1,new,false
+v15-483,"encuestar",,B1,new,false
+v15-484,"explotar",,B1,new,false
+v15-485,"irritar",,B1,new,false
+v15-486,"juzgar",,B1,new,false
+v15-487,"merecer",,B1,new,false
+v15-488,"perseguir",,B1,new,false
+v15-489,"suspirar",,B1,new,false
+v15-490,"vigilar",,B1,new,false
+v15-491,"la cancelación",,B1,new,false
+v15-492,"la pensión",,B1,new,false
+v15-493,"la anchura",,B1,new,false
+v15-494,"la albahaca",,B1,new,false
+v15-495,"el esguince",,B1,new,false
+v15-496,"la separación",,B1,new,false
+v15-497,"completar",,B1,new,false
+v15-498,"la responsabilidad",,B1,new,false
+v15-499,"adjuntar",,B1,new,false
+v15-500,"la cuota",,B1,new,false
+v15-501,"el municipio",,B1,new,false
+v15-502,"la fauna",,B1,new,false
+v15-503,"la actuación",,B1,new,false
+v15-504,"aplaudir",,B1,new,false
+v15-505,"el historial",,B1,new,false
+v15-506,"digital",,B1,new,false
+v15-507,"la alternativa",,B1,new,false
+v15-508,"el método",,B1,new,false
+v15-509,"la pertenencia",,B1,new,false
+v15-510,"existir",,B1,new,false
+v15-511,"estar de pie",,B1,new,false
+v15-512,"anual",,B1,new,false
+v15-513,"seguramente",,B1,new,false
+v15-514,"debido a",,B1,new,false
+v15-515,"tener cuidado",,B1,new,false
+a2-97,"el ático",A2,B2,reassigned,false
+a2-343,"el despido",A2,B2,reassigned,false
+a2-415,"la cuenta corriente",A2,B2,reassigned,false
+a2-412,"el interés bancario",A2,B2,reassigned,false
+a2-370,"el requisito previo",A2,B2,reassigned,false
+b1-46,"abastecer",B1,B2,reassigned,false
+b1-47,"abstenerse",B1,B2,reassigned,false
+b1-53,"acreditar",B1,B2,reassigned,false
+b1-55,"adentrarse",B1,B2,reassigned,false
+b1-56,"adherirse",B1,B2,reassigned,false
+b1-59,"afianzar",B1,B2,reassigned,false
+b1-60,"agilizar",B1,B2,reassigned,false
+b1-62,"albergar",B1,B2,reassigned,false
+b1-64,"allanar",B1,B2,reassigned,false
+b1-70,"apropiarse",B1,B2,reassigned,false
+b1-73,"articular",B1,B2,reassigned,false
+b1-78,"atribuir",B1,B2,reassigned,false
+b1-80,"automatizar",B1,B2,reassigned,false
+b1-84,"capacitar",B1,B2,reassigned,false
+b1-86,"carecer de",B1,B2,reassigned,false
+b1-87,"cautivar",B1,B2,reassigned,false
+b1-89,"cesar",B1,B2,reassigned,false
+b1-92,"cobijar",B1,B2,reassigned,false
+b1-94,"colapsar",B1,B2,reassigned,false
+b1-95,"comercializar",B1,B2,reassigned,false
+b1-96,"compaginar",B1,B2,reassigned,false
+b1-97,"complementar",B1,B2,reassigned,false
+b1-100,"concebir",B1,B2,reassigned,false
+b1-105,"conferir",B1,B2,reassigned,false
+b1-107,"confrontar",B1,B2,reassigned,false
+b1-108,"congregar",B1,B2,reassigned,false
+b1-109,"conllevar",B1,B2,reassigned,false
+b1-110,"consagrar",B1,B2,reassigned,false
+b1-113,"constatar",B1,B2,reassigned,false
+b1-114,"constituir",B1,B2,reassigned,false
+b1-118,"contrarrestar",B1,B2,reassigned,false
+b1-125,"costear",B1,B2,reassigned,false
+b1-126,"cuestionar",B1,B2,reassigned,false
+b1-133,"delegar",B1,B2,reassigned,false
+b1-134,"demandar",B1,B2,reassigned,false
+b1-137,"derivar",B1,B2,reassigned,false
+b1-146,"desempeñar",B1,B2,reassigned,false
+b1-147,"desenvolverse",B1,B2,reassigned,false
+b1-151,"desmentir",B1,B2,reassigned,false
+b1-155,"desplegar",B1,B2,reassigned,false
+b1-157,"destinar",B1,B2,reassigned,false
+b1-159,"deteriorar",B1,B2,reassigned,false
+b1-161,"diagnosticar",B1,B2,reassigned,false
+b1-164,"dimitir",B1,B2,reassigned,false
+b1-167,"disolver",B1,B2,reassigned,false
+b1-169,"disputar",B1,B2,reassigned,false
+b1-171,"diversificar",B1,B2,reassigned,false
+b1-173,"dotar",B1,B2,reassigned,false
+b1-174,"efectuar",B1,B2,reassigned,false
+b1-178,"emanciparse",B1,B2,reassigned,false
+b1-184,"encomendar",B1,B2,reassigned,false
+b1-185,"encubrir",B1,B2,reassigned,false
+b1-186,"endeudarse",B1,B2,reassigned,false
+b1-187,"enfatizar",B1,B2,reassigned,false
+b1-188,"englobar",B1,B2,reassigned,false
+b1-190,"ensamblar",B1,B2,reassigned,false
+b1-191,"entablar",B1,B2,reassigned,false
+b1-196,"esbozar",B1,B2,reassigned,false
+b1-197,"escasear",B1,B2,reassigned,false
+b1-199,"especular",B1,B2,reassigned,false
+b1-200,"estabilizar",B1,B2,reassigned,false
+b1-205,"estructurar",B1,B2,reassigned,false
+b1-206,"evocar",B1,B2,reassigned,false
+b1-207,"exceder",B1,B2,reassigned,false
+b1-208,"excluir",B1,B2,reassigned,false
+b1-209,"expandir",B1,B2,reassigned,false
+b1-218,"fraccionar",B1,B2,reassigned,false
+b1-221,"fusionar",B1,B2,reassigned,false
+b1-225,"habilitar",B1,B2,reassigned,false
+b1-231,"implantar",B1,B2,reassigned,false
+b1-232,"implementar",B1,B2,reassigned,false
+b1-234,"incidir",B1,B2,reassigned,false
+b1-236,"incrementar",B1,B2,reassigned,false
+b1-237,"incumplir",B1,B2,reassigned,false
+b1-238,"indemnizar",B1,B2,reassigned,false
+b1-240,"inducir",B1,B2,reassigned,false
+b1-241,"infringir",B1,B2,reassigned,false
+b1-242,"innovar",B1,B2,reassigned,false
+b1-250,"invocar",B1,B2,reassigned,false
+b1-252,"legitimar",B1,B2,reassigned,false
+b1-257,"materializar",B1,B2,reassigned,false
+b1-258,"mediar",B1,B2,reassigned,false
+b1-259,"minimizar",B1,B2,reassigned,false
+b1-260,"moderar",B1,B2,reassigned,false
+b1-264,"nacionalizar",B1,B2,reassigned,false
+b1-265,"normalizar",B1,B2,reassigned,false
+b1-266,"obstaculizar",B1,B2,reassigned,false
+b1-270,"optimizar",B1,B2,reassigned,false
+b1-271,"otorgar",B1,B2,reassigned,false
+b1-272,"pacificar",B1,B2,reassigned,false
+b1-273,"patrocinar",B1,B2,reassigned,false
+b1-274,"perfeccionar",B1,B2,reassigned,false
+b1-278,"ponderar",B1,B2,reassigned,false
+b1-279,"potenciar",B1,B2,reassigned,false
+b1-280,"precisar",B1,B2,reassigned,false
+b1-281,"predominar",B1,B2,reassigned,false
+b1-282,"presenciar",B1,B2,reassigned,false
+b1-283,"preservar",B1,B2,reassigned,false
+b1-286,"priorizar",B1,B2,reassigned,false
+b1-287,"proceder",B1,B2,reassigned,false
+b1-288,"procesar",B1,B2,reassigned,false
+b1-289,"profundizar",B1,B2,reassigned,false
+b1-290,"promover",B1,B2,reassigned,false
+b1-291,"pronosticar",B1,B2,reassigned,false
+b1-293,"prorrogar",B1,B2,reassigned,false
+b1-294,"prosperar",B1,B2,reassigned,false
+b1-297,"radicar en",B1,B2,reassigned,false
+b1-300,"reanudar",B1,B2,reassigned,false
+b1-301,"recabar",B1,B2,reassigned,false
+b1-302,"recalcar",B1,B2,reassigned,false
+b1-303,"reciclarse",B1,B2,reassigned,false
+b1-306,"rectificar",B1,B2,reassigned,false
+b1-307,"recurrir a",B1,B2,reassigned,false
+b1-308,"redefinir",B1,B2,reassigned,false
+b1-312,"refutar",B1,B2,reassigned,false
+b1-313,"regular",B1,B2,reassigned,false
+b1-314,"reivindicar",B1,B2,reassigned,false
+b1-316,"relevar",B1,B2,reassigned,false
+b1-317,"remediar",B1,B2,reassigned,false
+b1-318,"remontar",B1,B2,reassigned,false
+b1-322,"requerir",B1,B2,reassigned,false
+b1-324,"respaldar",B1,B2,reassigned,false
+b1-325,"restablecer",B1,B2,reassigned,false
+b1-328,"reunificar",B1,B2,reassigned,false
+b1-329,"revertir",B1,B2,reassigned,false
+b1-331,"rotar",B1,B2,reassigned,false
+b1-332,"saldar",B1,B2,reassigned,false
+b1-333,"salvaguardar",B1,B2,reassigned,false
+b1-335,"segmentar",B1,B2,reassigned,false
+b1-339,"sobrellevar",B1,B2,reassigned,false
+b1-341,"solventar",B1,B2,reassigned,false
+b1-343,"subsanar",B1,B2,reassigned,false
+b1-344,"subsistir",B1,B2,reassigned,false
+b1-346,"supervisar",B1,B2,reassigned,false
+b1-349,"sustentar",B1,B2,reassigned,false
+b1-350,"tantear",B1,B2,reassigned,false
+b1-352,"tergiversar",B1,B2,reassigned,false
+b1-356,"transferir",B1,B2,reassigned,false
+b1-357,"trascender",B1,B2,reassigned,false
+b1-359,"ultimar",B1,B2,reassigned,false
+b1-361,"velar por",B1,B2,reassigned,false
+b1-362,"vincular",B1,B2,reassigned,false
+b1-363,"abogar por",B1,B2,reassigned,false
+b1-364,"agudizar",B1,B2,reassigned,false
+b1-365,"amortizar",B1,B2,reassigned,false
+b1-368,"certificar",B1,B2,reassigned,false
+b1-371,"desincentivar",B1,B2,reassigned,false
+b1-372,"desvincular",B1,B2,reassigned,false
+b1-377,"fraguar",B1,B2,reassigned,false
+b1-378,"incentivar",B1,B2,reassigned,false
+b1-379,"invalidar",B1,B2,reassigned,false
+b1-382,"obviar",B1,B2,reassigned,false
+b1-384,"pilotear",B1,B2,reassigned,false
+b1-386,"reconducir",B1,B2,reassigned,false
+b1-388,"repudiar",B1,B2,reassigned,false
+b1-391,"suplantar",B1,B2,reassigned,false
+b1-393,"trastocar",B1,B2,reassigned,false
+b1-397,"la premisa",B1,B2,reassigned,false
+b1-404,"la réplica",B1,B2,reassigned,false
+b1-405,"el consenso",B1,B2,reassigned,false
+b1-406,"la controversia",B1,B2,reassigned,false
+b1-408,"la imparcialidad",B1,B2,reassigned,false
+b1-409,"la subjetividad",B1,B2,reassigned,false
+b1-417,"la correlación",B1,B2,reassigned,false
+b1-419,"el indicador",B1,B2,reassigned,false
+b1-422,"la proyección",B1,B2,reassigned,false
+b1-423,"la estadística",B1,B2,reassigned,false
+b1-427,"el hallazgo",B1,B2,reassigned,false
+b1-429,"el ensayo clínico",B1,B2,reassigned,false
+b1-430,"la credibilidad",B1,B2,reassigned,false
+b1-431,"la falsedad",B1,B2,reassigned,false
+b1-436,"la paradoja",B1,B2,reassigned,false
+b1-443,"la implementación",B1,B2,reassigned,false
+b1-446,"la dirección ejecutiva",B1,B2,reassigned,false
+b1-448,"la autonomía",B1,B2,reassigned,false
+b1-450,"la cualificación",B1,B2,reassigned,false
+b1-453,"la especialización",B1,B2,reassigned,false
+b1-455,"el desempeño",B1,B2,reassigned,false
+b1-458,"el agotamiento profesional",B1,B2,reassigned,false
+b1-461,"la competitividad",B1,B2,reassigned,false
+b1-462,"la mediación",B1,B2,reassigned,false
+b1-464,"la cláusula",B1,B2,reassigned,false
+b1-465,"la prórroga",B1,B2,reassigned,false
+b1-466,"la rescisión",B1,B2,reassigned,false
+b1-467,"el convenio colectivo",B1,B2,reassigned,false
+b1-469,"la estabilidad laboral",B1,B2,reassigned,false
+b1-471,"la remuneración",B1,B2,reassigned,false
+b1-472,"la seguridad social",B1,B2,reassigned,false
+b1-473,"el subsidio",B1,B2,reassigned,false
+b1-474,"la inflación",B1,B2,reassigned,false
+b1-475,"la expansión económica",B1,B2,reassigned,false
+b1-476,"el poder adquisitivo",B1,B2,reassigned,false
+b1-478,"el ingreso bruto",B1,B2,reassigned,false
+b1-479,"el patrimonio",B1,B2,reassigned,false
+b1-481,"la rentabilidad",B1,B2,reassigned,false
+b1-482,"la diversificación",B1,B2,reassigned,false
+b1-485,"el tipo de interés",B1,B2,reassigned,false
+b1-487,"la quiebra",B1,B2,reassigned,false
+b1-488,"el déficit",B1,B2,reassigned,false
+b1-491,"la exención",B1,B2,reassigned,false
+b1-493,"la financiación",B1,B2,reassigned,false
+b1-494,"el capital inicial",B1,B2,reassigned,false
+b1-495,"la empresa emergente",B1,B2,reassigned,false
+b1-497,"la oferta y la demanda",B1,B2,reassigned,false
+b1-498,"la cadena de suministro",B1,B2,reassigned,false
+b1-502,"el posicionamiento",B1,B2,reassigned,false
+b1-505,"la garantía legal",B1,B2,reassigned,false
+b1-506,"la póliza",B1,B2,reassigned,false
+b1-509,"el fiscal",B1,B2,reassigned,false
+b1-510,"el demandante",B1,B2,reassigned,false
+b1-513,"el recurso judicial",B1,B2,reassigned,false
+b1-514,"la infracción",B1,B2,reassigned,false
+b1-519,"la constitución",B1,B2,reassigned,false
+b1-520,"el reglamento",B1,B2,reassigned,false
+b1-521,"la normativa",B1,B2,reassigned,false
+b1-522,"la vigencia",B1,B2,reassigned,false
+b1-525,"la candidatura",B1,B2,reassigned,false
+b1-526,"el electorado",B1,B2,reassigned,false
+b1-529,"el autoritarismo",B1,B2,reassigned,false
+b1-531,"la ciudadanía",B1,B2,reassigned,false
+b1-534,"la exclusión",B1,B2,reassigned,false
+b1-537,"la vulnerabilidad",B1,B2,reassigned,false
+b1-539,"la protección social",B1,B2,reassigned,false
+b1-541,"la política pública",B1,B2,reassigned,false
+b1-543,"la burocracia",B1,B2,reassigned,false
+b1-544,"la rendición de cuentas",B1,B2,reassigned,false
+b1-545,"el soborno",B1,B2,reassigned,false
+b1-546,"el abuso de poder",B1,B2,reassigned,false
+b1-547,"el tratado",B1,B2,reassigned,false
+b1-550,"la reconciliación",B1,B2,reassigned,false
+b1-552,"la reunificación familiar",B1,B2,reassigned,false
+b1-554,"la lengua minoritaria",B1,B2,reassigned,false
+b1-555,"la diversidad lingüística",B1,B2,reassigned,false
+b1-556,"la memoria colectiva",B1,B2,reassigned,false
+b1-557,"la conmemoración",B1,B2,reassigned,false
+b1-559,"la mortalidad",B1,B2,reassigned,false
+b1-560,"la densidad de población",B1,B2,reassigned,false
+b1-562,"la metrópoli",B1,B2,reassigned,false
+b1-563,"la infraestructura",B1,B2,reassigned,false
+b1-564,"la movilidad urbana",B1,B2,reassigned,false
+b1-565,"la accesibilidad",B1,B2,reassigned,false
+b1-566,"la vivienda asequible",B1,B2,reassigned,false
+b1-568,"la sostenibilidad",B1,B2,reassigned,false
+b1-570,"la cadena alimentaria",B1,B2,reassigned,false
+b1-571,"la extinción",B1,B2,reassigned,false
+b1-576,"la ganadería",B1,B2,reassigned,false
+b1-578,"la emisión",B1,B2,reassigned,false
+b1-579,"la atmósfera",B1,B2,reassigned,false
+b1-593,"la transformación digital",B1,B2,reassigned,false
+b1-594,"el algoritmo",B1,B2,reassigned,false
+b1-599,"el protocolo",B1,B2,reassigned,false
+b1-604,"la compatibilidad",B1,B2,reassigned,false
+b1-606,"la sincronización",B1,B2,reassigned,false
+b1-613,"la confidencialidad",B1,B2,reassigned,false
+b1-614,"el anonimato",B1,B2,reassigned,false
+b1-616,"la manipulación mediática",B1,B2,reassigned,false
+b1-617,"la verificación de hechos",B1,B2,reassigned,false
+b1-618,"la brecha digital",B1,B2,reassigned,false
+b1-621,"la memoria a largo plazo",B1,B2,reassigned,false
+b1-635,"la exposición oral",B1,B2,reassigned,false
+b1-636,"el aprendizaje autónomo",B1,B2,reassigned,false
+b1-642,"la vulnerabilidad emocional",B1,B2,reassigned,false
+b1-653,"la reciprocidad",B1,B2,reassigned,false
+b1-655,"la discreción",B1,B2,reassigned,false
+b1-656,"la sensatez",B1,B2,reassigned,false
+b1-659,"la rigidez",B1,B2,reassigned,false
+b1-660,"la determinación",B1,B2,reassigned,false
+b1-661,"la cobardía",B1,B2,reassigned,false
+b1-665,"la afinidad",B1,B2,reassigned,false
+b1-667,"la pérdida afectiva",B1,B2,reassigned,false
+b1-670,"el equilibrio emocional",B1,B2,reassigned,false
+b1-673,"la fuerza muscular",B1,B2,reassigned,false
+b1-674,"la recuperación física",B1,B2,reassigned,false
+b1-676,"la deshidratación",B1,B2,reassigned,false
+b1-682,"el seguimiento médico",B1,B2,reassigned,false
+b1-698,"la prosa",B1,B2,reassigned,false
+b1-704,"la originalidad",B1,B2,reassigned,false
+b1-707,"la artesanía tradicional",B1,B2,reassigned,false
+b1-708,"la puesta en escena",B1,B2,reassigned,false
+b1-709,"la armonía",B1,B2,reassigned,false
+b1-712,"el periodismo de investigación",B1,B2,reassigned,false
+b1-715,"la obligación moral",B1,B2,reassigned,false
+b1-716,"la libertad individual",B1,B2,reassigned,false
+b1-717,"la tolerancia religiosa",B1,B2,reassigned,false
+b1-719,"adverso",B1,B2,reassigned,false
+b1-720,"aleatorio",B1,B2,reassigned,false
+b1-721,"ambiguo",B1,B2,reassigned,false
+b1-722,"análogo",B1,B2,reassigned,false
+b1-724,"arbitrario",B1,B2,reassigned,false
+b1-725,"arraigado",B1,B2,reassigned,false
+b1-729,"cauteloso",B1,B2,reassigned,false
+b1-734,"concurrente",B1,B2,reassigned,false
+b1-736,"consecutivo",B1,B2,reassigned,false
+b1-737,"consolidado",B1,B2,reassigned,false
+b1-738,"contundente",B1,B2,reassigned,false
+b1-739,"controvertido",B1,B2,reassigned,false
+b1-740,"convencional",B1,B2,reassigned,false
+b1-743,"decisivo",B1,B2,reassigned,false
+b1-746,"desproporcionado",B1,B2,reassigned,false
+b1-751,"duradero",B1,B2,reassigned,false
+b1-753,"elocuente",B1,B2,reassigned,false
+b1-754,"emergente",B1,B2,reassigned,false
+b1-756,"equivalente",B1,B2,reassigned,false
+b1-759,"estratégico",B1,B2,reassigned,false
+b1-760,"ético",B1,B2,reassigned,false
+b1-763,"explícito",B1,B2,reassigned,false
+b1-769,"generalizado",B1,B2,reassigned,false
+b1-773,"imparcial",B1,B2,reassigned,false
+b1-775,"inagotable",B1,B2,reassigned,false
+b1-777,"incondicional",B1,B2,reassigned,false
+b1-778,"incógnito",B1,B2,reassigned,false
+b1-780,"indispensable",B1,B2,reassigned,false
+b1-782,"innovador",B1,B2,reassigned,false
+b1-783,"inofensivo",B1,B2,reassigned,false
+b1-785,"insignificante",B1,B2,reassigned,false
+b1-786,"integral",B1,B2,reassigned,false
+b1-788,"inverso",B1,B2,reassigned,false
+b1-790,"irreversible",B1,B2,reassigned,false
+b1-791,"legítimo",B1,B2,reassigned,false
+b1-792,"lucrativo",B1,B2,reassigned,false
+b1-793,"marginal",B1,B2,reassigned,false
+b1-794,"medible",B1,B2,reassigned,false
+b1-795,"minucioso",B1,B2,reassigned,false
+b1-796,"multilateral",B1,B2,reassigned,false
+b1-797,"mutable",B1,B2,reassigned,false
+b1-800,"obsoleto",B1,B2,reassigned,false
+b1-801,"óptimo",B1,B2,reassigned,false
+b1-802,"orgánico",B1,B2,reassigned,false
+b1-803,"parcial",B1,B2,reassigned,false
+b1-804,"peculiar",B1,B2,reassigned,false
+b1-805,"perjudicial",B1,B2,reassigned,false
+b1-806,"persuasivo",B1,B2,reassigned,false
+b1-807,"plausible",B1,B2,reassigned,false
+b1-808,"potencial",B1,B2,reassigned,false
+b1-809,"precario",B1,B2,reassigned,false
+b1-810,"predecible",B1,B2,reassigned,false
+b1-811,"prematuro",B1,B2,reassigned,false
+b1-812,"prescindible",B1,B2,reassigned,false
+b1-813,"preventivo",B1,B2,reassigned,false
+b1-814,"proactivo",B1,B2,reassigned,false
+b1-815,"progresivo",B1,B2,reassigned,false
+b1-816,"prolongado",B1,B2,reassigned,false
+b1-818,"prudente",B1,B2,reassigned,false
+b1-819,"racional",B1,B2,reassigned,false
+b1-820,"recíproco",B1,B2,reassigned,false
+b1-821,"redundante",B1,B2,reassigned,false
+b1-826,"restrictivo",B1,B2,reassigned,false
+b1-827,"reversible",B1,B2,reassigned,false
+b1-828,"robusto",B1,B2,reassigned,false
+b1-831,"selectivo",B1,B2,reassigned,false
+b1-832,"simultáneo",B1,B2,reassigned,false
+b1-835,"subjetivo",B1,B2,reassigned,false
+b1-837,"sustancial",B1,B2,reassigned,false
+b1-840,"totalitario",B1,B2,reassigned,false
+b1-841,"trascendental",B1,B2,reassigned,false
+b1-844,"universal",B1,B2,reassigned,false
+b1-845,"veraz",B1,B2,reassigned,false
+b1-846,"viable",B1,B2,reassigned,false
+b1-848,"vulnerable",B1,B2,reassigned,false
+b1-856,"en virtud de",B1,B2,reassigned,false
+b1-858,"con tal de que",B1,B2,reassigned,false
+b1-861,"en la medida en que",B1,B2,reassigned,false
+b1-865,"por consiguiente",B1,B2,reassigned,false
+b1-866,"en consecuencia",B1,B2,reassigned,false
+b1-868,"no obstante",B1,B2,reassigned,false
+b1-869,"con todo",B1,B2,reassigned,false
+b1-874,"en definitiva",B1,B2,reassigned,false
+b1-879,"en lo sucesivo",B1,B2,reassigned,false
+b1-880,"acto seguido",B1,B2,reassigned,false
+b1-882,"simultáneamente",B1,B2,reassigned,false
+b1-887,"de antemano",B1,B2,reassigned,false
+b1-890,"bajo ningún concepto",B1,B2,reassigned,false
+b1-893,"en apariencia",B1,B2,reassigned,false
+b1-895,"en gran medida",B1,B2,reassigned,false
+b1-900,"en lo referente a",B1,B2,reassigned,false
+b1-901,"de conformidad con",B1,B2,reassigned,false
+b1-902,"al margen de",B1,B2,reassigned,false
+b1-905,"en beneficio de",B1,B2,reassigned,false
+b1-909,"en ausencia de",B1,B2,reassigned,false
+b1-910,"en presencia de",B1,B2,reassigned,false
+b1-914,"en aras de",B1,B2,reassigned,false
+b1-918,"adoptar una postura",B1,B2,reassigned,false
+b1-919,"poner de relieve",B1,B2,reassigned,false
+b1-920,"sacar a la luz",B1,B2,reassigned,false
+b1-922,"hacer hincapié en",B1,B2,reassigned,false
+b1-924,"hacer caso omiso",B1,B2,reassigned,false
+b1-925,"dar por sentado",B1,B2,reassigned,false
+b1-926,"poner en duda",B1,B2,reassigned,false
+b1-928,"estar en condiciones de",B1,B2,reassigned,false
+b1-931,"tomar las riendas",B1,B2,reassigned,false
+b1-934,"dar lugar a",B1,B2,reassigned,false
+b1-935,"venir a ser",B1,B2,reassigned,false
+b1-936,"estar por ver",B1,B2,reassigned,false
+b1-940,"ajustarse al presupuesto",B1,B2,reassigned,false
+b1-941,"alcanzar un consenso",B1,B2,reassigned,false
+b1-943,"establecer prioridades",B1,B2,reassigned,false
+b1-944,"rendir cuentas",B1,B2,reassigned,false
+b1-945,"asumir la responsabilidad",B1,B2,reassigned,false
+b1-946,"surtir efecto",B1,B2,reassigned,false
+b1-947,"entrar en vigor",B1,B2,reassigned,false
+b1-948,"estar en trámite",B1,B2,reassigned,false
+b1-951,"plantear una cuestión",B1,B2,reassigned,false
+b1-953,"contrastar fuentes",B1,B2,reassigned,false
+b1-954,"poner en contexto",B1,B2,reassigned,false
+b1-955,"por iniciativa propia",B1,B2,reassigned,false
+b1-956,"de mutuo acuerdo",B1,B2,reassigned,false
+b1-957,"sin previo aviso",B1,B2,reassigned,false
+b1-960,"sistemáticamente",B1,B2,reassigned,false
+b1-961,"involuntariamente",B1,B2,reassigned,false
+b1-962,"conscientemente",B1,B2,reassigned,false
+b1-963,"intencionadamente",B1,B2,reassigned,false
+b1-965,"paulatinamente",B1,B2,reassigned,false
+b1-968,"íntegramente",B1,B2,reassigned,false
+b1-969,"exclusivamente",B1,B2,reassigned,false
+b1-971,"considerablemente",B1,B2,reassigned,false
+b1-973,"meramente",B1,B2,reassigned,false
+b1-974,"presuntamente",B1,B2,reassigned,false
+b1-976,"consecuentemente",B1,B2,reassigned,false
+b1-977,"recíprocamente",B1,B2,reassigned,false
+b1-978,"indistintamente",B1,B2,reassigned,false
+b1-979,"colectivamente",B1,B2,reassigned,false
+b1-981,"la aptitud",B1,B2,reassigned,false
+b1-982,"el activo",B1,B2,reassigned,false
+b1-984,"la legislación",B1,B2,reassigned,false
+b1-985,"la asistencia social",B1,B2,reassigned,false
+b1-987,"la escasez",B1,B2,reassigned,false
+b1-988,"la fuente fiable",B1,B2,reassigned,false
+b1-995,"invariable",B1,B2,reassigned,false
+b1-996,"riguroso",B1,B2,reassigned,false
+b1-998,"con vistas a",B1,B2,reassigned,false
+b1-999,"con pleno conocimiento",B1,B2,reassigned,false
+v15-516,"la timidez",,B2,new,false
+v15-517,"la ternura",,B2,new,false
+v15-518,"tacaño",,B2,new,false
+v15-519,"el temperamento",,B2,new,false
+v15-520,"la frente",,B2,new,false
+v15-521,"la mejilla",,B2,new,false
+v15-522,"la barbilla",,B2,new,false
+v15-523,"la ceja",,B2,new,false
+v15-524,"la uña",,B2,new,false
+v15-525,"la lágrima",,B2,new,false
+v15-526,"el sudor",,B2,new,false
+v15-527,"la cicatriz",,B2,new,false
+v15-528,"el gesto",,B2,new,false
+v15-529,"el aspecto",,B2,new,false
+v15-530,"agacharse",,B2,new,false
+v15-531,"acariciar",,B2,new,false
+v15-532,"bostezar",,B2,new,false
+v15-533,"masticar",,B2,new,false
+v15-534,"aguantar",,B2,new,false
+v15-535,"dar a luz",,B2,new,false
+v15-536,"fallecer",,B2,new,false
+v15-537,"la hipótesis",,B2,new,false
+v15-538,"la inferencia",,B2,new,false
+v15-539,"el fundamento",,B2,new,false
+v15-540,"la lógica",,B2,new,false
+v15-541,"el criterio",,B2,new,false
+v15-542,"el enfoque",,B2,new,false
+v15-543,"el matiz",,B2,new,false
+v15-544,"la objeción",,B2,new,false
+v15-545,"la contradicción",,B2,new,false
+v15-546,"la discrepancia",,B2,new,false
+v15-547,"el prejuicio",,B2,new,false
+v15-548,"la parcialidad",,B2,new,false
+v15-549,"la objetividad",,B2,new,false
+v15-550,"la precisión",,B2,new,false
+v15-551,"la ambigüedad",,B2,new,false
+v15-552,"el contraste",,B2,new,false
+v15-553,"la equivalencia",,B2,new,false
+v15-554,"la relación causal",,B2,new,false
+v15-555,"la variable",,B2,new,false
+v15-556,"la tendencia",,B2,new,false
+v15-557,"el porcentaje",,B2,new,false
+v15-558,"la estimación",,B2,new,false
+v15-559,"la muestra",,B2,new,false
+v15-560,"la medición",,B2,new,false
+v15-561,"la comprobación",,B2,new,false
+v15-562,"la fiabilidad",,B2,new,false
+v15-563,"la autenticidad",,B2,new,false
+v15-564,"la veracidad",,B2,new,false
+v15-565,"la cita textual",,B2,new,false
+v15-566,"la metáfora",,B2,new,false
+v15-567,"la alusión",,B2,new,false
+v15-568,"la finalidad",,B2,new,false
+v15-569,"la táctica",,B2,new,false
+v15-570,"la ejecución",,B2,new,false
+v15-571,"la coordinación",,B2,new,false
+v15-572,"la supervisión",,B2,new,false
+v15-573,"la jerarquía",,B2,new,false
+v15-574,"la delegación",,B2,new,false
+v15-575,"la destreza",,B2,new,false
+v15-576,"la capacitación",,B2,new,false
+v15-577,"la productividad",,B2,new,false
+v15-578,"la eficiencia",,B2,new,false
+v15-579,"la conciliación laboral",,B2,new,false
+v15-580,"la rivalidad",,B2,new,false
+v15-581,"el pacto",,B2,new,false
+v15-582,"la condición contractual",,B2,new,false
+v15-583,"el incumplimiento",,B2,new,false
+v15-584,"la indemnización",,B2,new,false
+v15-585,"el sindicato",,B2,new,false
+v15-586,"el conflicto laboral",,B2,new,false
+v15-587,"la precariedad",,B2,new,false
+v15-588,"el incentivo",,B2,new,false
+v15-589,"la prestación",,B2,new,false
+v15-590,"la cotización",,B2,new,false
+v15-591,"la recesión",,B2,new,false
+v15-592,"la recuperación económica",,B2,new,false
+v15-593,"la solvencia",,B2,new,false
+v15-594,"la aportación",,B2,new,false
+v15-595,"el emprendimiento",,B2,new,false
+v15-596,"el modelo de negocio",,B2,new,false
+v15-597,"la logística",,B2,new,false
+v15-598,"la comercialización",,B2,new,false
+v15-599,"la visibilidad",,B2,new,false
+v15-600,"la audiencia",,B2,new,false
+v15-601,"la retroalimentación",,B2,new,false
+v15-602,"el acusado",,B2,new,false
+v15-603,"la apelación",,B2,new,false
+v15-604,"la sanción",,B2,new,false
+v15-605,"el decreto",,B2,new,false
+v15-606,"la resolución",,B2,new,false
+v15-607,"el congreso",,B2,new,false
+v15-608,"el mandato",,B2,new,false
+v15-609,"la campaña electoral",,B2,new,false
+v15-610,"la abstención",,B2,new,false
+v15-611,"el referéndum",,B2,new,false
+v15-612,"la coalición",,B2,new,false
+v15-613,"la república",,B2,new,false
+v15-614,"la soberanía",,B2,new,false
+v15-615,"la libertad de expresión",,B2,new,false
+v15-616,"la inclusión",,B2,new,false
+v15-617,"la equidad",,B2,new,false
+v15-618,"la justicia social",,B2,new,false
+v15-619,"la marginación",,B2,new,false
+v15-620,"la cohesión social",,B2,new,false
+v15-621,"la movilidad social",,B2,new,false
+v15-622,"la representación política",,B2,new,false
+v15-623,"la administración pública",,B2,new,false
+v15-624,"la entidad",,B2,new,false
+v15-625,"la transparencia",,B2,new,false
+v15-626,"la diplomacia",,B2,new,false
+v15-627,"el acuerdo bilateral",,B2,new,false
+v15-628,"la cooperación internacional",,B2,new,false
+v15-629,"la tregua",,B2,new,false
+v15-630,"el alto el fuego",,B2,new,false
+v15-631,"el desplazamiento",,B2,new,false
+v15-632,"el asilo",,B2,new,false
+v15-633,"la asimilación",,B2,new,false
+v15-634,"el bilingüismo",,B2,new,false
+v15-635,"la herencia cultural",,B2,new,false
+v15-636,"el patrimonio cultural",,B2,new,false
+v15-637,"el legado",,B2,new,false
+v15-638,"la demografía",,B2,new,false
+v15-639,"el envejecimiento",,B2,new,false
+v15-640,"el censo",,B2,new,false
+v15-641,"la urbanización",,B2,new,false
+v15-642,"la periferia",,B2,new,false
+v15-643,"el espacio público",,B2,new,false
+v15-644,"el desarrollo sostenible",,B2,new,false
+v15-645,"la huella ecológica",,B2,new,false
+v15-646,"el ecosistema",,B2,new,false
+v15-647,"la deforestación",,B2,new,false
+v15-648,"la erosión",,B2,new,false
+v15-649,"la resiliencia",,B2,new,false
+v15-650,"la transición energética",,B2,new,false
+v15-651,"la gestión de residuos",,B2,new,false
+v15-652,"la materia prima",,B2,new,false
+v15-653,"el abastecimiento",,B2,new,false
+v15-654,"el avance tecnológico",,B2,new,false
+v15-655,"la automatización",,B2,new,true
+b1-227,"homogeneizar",B1,B2,reassigned,true
+b1-239,"individualizar",B1,B2,reassigned,true
+b1-358,"tributar",B1,B2,reassigned,true
+b1-360,"urbanizar",B1,B2,reassigned,true
+b1-376,"fiscalizar",B1,B2,reassigned,true
+b1-383,"patentar",B1,B2,reassigned,true
+b1-483,"la acción bursátil",B1,B2,reassigned,true
+b1-484,"el índice bursátil",B1,B2,reassigned,true
+b1-486,"el acreedor",B1,B2,reassigned,true
+b1-490,"el ejercicio fiscal",B1,B2,reassigned,true
+b1-492,"la fiscalidad",B1,B2,reassigned,true
+b1-504,"la tasa de conversión",B1,B2,reassigned,true
+b1-507,"la franquicia",B1,B2,reassigned,true
+b1-517,"la libertad condicional",B1,B2,reassigned,true
+b1-553,"la interculturalidad",B1,B2,reassigned,true
+b1-561,"el éxodo rural",B1,B2,reassigned,true
+b1-567,"la planificación urbana",B1,B2,reassigned,true
+b1-569,"la biodiversidad",B1,B2,reassigned,true
+b1-572,"la desertificación",B1,B2,reassigned,true
+b1-573,"el suelo fértil",B1,B2,reassigned,true
+b1-574,"la agricultura sostenible",B1,B2,reassigned,true
+b1-577,"el recurso renovable",B1,B2,reassigned,true
+b1-580,"la mitigación",B1,B2,reassigned,true
+b1-581,"la adaptación climática",B1,B2,reassigned,true
+b1-582,"la energía eólica",B1,B2,reassigned,true
+b1-583,"la eficiencia energética",B1,B2,reassigned,true
+b1-584,"la autosuficiencia",B1,B2,reassigned,true
+b1-585,"la economía circular",B1,B2,reassigned,true
+b1-586,"el compostaje",B1,B2,reassigned,true
+b1-587,"el vertido",B1,B2,reassigned,true
+b1-589,"la potabilización",B1,B2,reassigned,true
+b1-590,"la depuración",B1,B2,reassigned,true
+b1-591,"el acuífero",B1,B2,reassigned,true
+b1-595,"el aprendizaje automático",B1,B2,reassigned,true
+b1-596,"el conjunto de datos",B1,B2,reassigned,true
+b1-597,"la infraestructura informática",B1,B2,reassigned,true
+b1-598,"el alojamiento web",B1,B2,reassigned,true
+b1-601,"la integración tecnológica",B1,B2,reassigned,true
+b1-603,"la depuración de errores",B1,B2,reassigned,true
+b1-605,"la escalabilidad",B1,B2,reassigned,true
+b1-607,"el tiempo de inactividad",B1,B2,reassigned,true
+b1-608,"la recuperación de datos",B1,B2,reassigned,true
+b1-609,"el cifrado",B1,B2,reassigned,true
+b1-610,"la autorización de acceso",B1,B2,reassigned,true
+b1-611,"el permiso de administrador",B1,B2,reassigned,true
+b1-612,"la filtración de datos",B1,B2,reassigned,true
+b1-615,"la huella digital en internet",B1,B2,reassigned,true
+b1-620,"la atención sostenida",B1,B2,reassigned,true
+b1-623,"la inmersión lingüística",B1,B2,reassigned,true
+b1-625,"la competencia comunicativa",B1,B2,reassigned,true
+b1-627,"la concordancia",B1,B2,reassigned,true
+b1-628,"la flexión",B1,B2,reassigned,true
+b1-632,"la norma culta",B1,B2,reassigned,true
+b1-675,"el metabolismo",B1,B2,reassigned,true
+b1-677,"la inmunidad",B1,B2,reassigned,true
+b1-679,"la afección",B1,B2,reassigned,true
+b1-681,"la detección precoz",B1,B2,reassigned,true
+b1-683,"la intervención quirúrgica",B1,B2,reassigned,true
+b1-685,"la prescripción",B1,B2,reassigned,true
+b1-686,"la disciplina científica",B1,B2,reassigned,true
+b1-687,"el átomo",B1,B2,reassigned,true
+b1-689,"la aceleración",B1,B2,reassigned,true
+b1-691,"la corriente eléctrica",B1,B2,reassigned,true
+b1-693,"la selección natural",B1,B2,reassigned,true
+b1-695,"la órbita",B1,B2,reassigned,true
+b1-696,"la constelación",B1,B2,reassigned,true
+b1-700,"el antagonista",B1,B2,reassigned,true
+b1-710,"la dirección cinematográfica",B1,B2,reassigned,true
+b1-711,"la cobertura informativa",B1,B2,reassigned,true
+b1-713,"la entrevista en profundidad",B1,B2,reassigned,true
+b1-742,"cuantitativo",B1,B2,reassigned,true
+b1-817,"prospectivo",B1,B2,reassigned,true
+b1-842,"transversal",B1,B2,reassigned,true
+b1-991,"la luz visible",B1,B2,reassigned,true

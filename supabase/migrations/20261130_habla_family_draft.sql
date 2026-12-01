@@ -7,7 +7,7 @@ create table public.habla_members (
   display_name text not null check (char_length(trim(display_name)) between 1 and 35),
   member_role text not null default 'learner' check (member_role in ('admin','learner')),
   enabled boolean not null default true,
-  initial_level text not null default 'A2' check (initial_level in ('A0','A1','A2','B1')),
+  initial_level text not null default 'A2' check (initial_level in ('A0','A1','A2','B1','B2')),
   created_at timestamptz not null default now()
 );
 create unique index habla_members_name_key on public.habla_members(lower(trim(display_name)));

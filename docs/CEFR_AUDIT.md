@@ -48,3 +48,24 @@ Next: review the per-target output for meaning, resolve specialist terms and unm
 Later literal mentions total 1,039 (A1: 246; A2: 415; B1: 378). This is a screening result, **not a count of incorrect levels**. Examples such as estación or letra demonstrate that an earlier use embedded in a collocation, another chapter, a variant or a different sense may be missed by this strict literal matching. Modern technological terms may be missing entirely. No match does not imply a level. Results are not sufficient to automatically reassign words.
 
 Existing live vocabulary levels and packs are unchanged. Next revision requires semantic review and stable-ID migration rather than automatic reassignment based on these candidates. No official CEFR certification is asserted.
+
+## v1.5 pedagogical revision — 2026-12-01
+
+The preceding audit is the **v1.4 baseline**, not the status of the revised curriculum. The v1.5 revision uses the PCIC source check as screening evidence, plus pedagogical judgment about everyday utility, meaning and topic. It does not use literal earliest mentions as automatic classifications. Adjacent-level placement can be intentional. A0 is supported pre-A1 preparation; some A1 items are deliberately introduced there.
+
+- All 2,500 prior normalized learning targets are retained. Five old duplicate row IDs map to the original canonical IDs. Added 655 distinct words/expressions. Reassigned 839 existing targets; see the machine-readable change list below. No level has a smaller unique inventory.
+- A0: 250; A1: 500; A2: 755; B1: 1,000; B2: 650 (575 general-course targets and 75 optional specialist/enrichment targets, not required B2 material). Total: 3,155 targets, 631 five-word packs; 3,080 core targets plus 75 optional.
+- Examples of adjustments: household tasks and illness vocabulary to A2; practical employment, contracts, complaints and travel complexities to B1; formal/abstract argumentation and financial/legal vocabulary to B2. New basic verbs such as ser, tener, poder and llamarse are placed early in A0. Narrow specialist terms (e.g. acuífero, potabilización, escalabilidad) remain accessible only as opt-in enrichment at the end of B2.
+- Added 80 B2 grammar questions, 16 listening questions and 20 each writing/speaking prompts, plus a higher-number range. Local feedback remains heuristic. Most vocabulary targets still use recognition/recall/listening/writing/speaking formats without individually authored contextual examples (226 entries have examples).
+- Reordered packs use stable lexical IDs/normalized keys. Existing approved packs are migrated into approved-word sets once; existing attempts, scores and sessions are retained. Old question IDs are mapped for history and same-day scoring. A learner may see a changed pack number; no new word is treated as approved merely because it occupies an old pack index. Optional enrichment requires deliberate opt-in after the B2 core.
+- Simulated DOM/storage tests verified all 631 five-word packs, unique IDs and valid choices, preservation of all prior vocabulary and legacy approvals, idempotent migration, alias handling, same-day score deduplication, pack advancement confirmation, all B2 skill modes, opt-in enrichment and local admin/level navigation. No real-device or independent linguistic QA yet.
+
+| Level | Words | Packs | Vocabulary variants | Other authored exercise variants |
+|---|---:|---:|---:|---:|
+| A0 | 250 | 50 | 1377 | 284 |
+| A1 | 500 | 100 | 2615 | 532 |
+| A2 | 755 | 151 | 3832 | 945 |
+| B1 | 1000 | 200 | 5055 | 962 |
+| B2 | 650 | 130 | 3265 | 136 |
+
+The reassignments are logged in [cefr-v15-revision.csv](cefr-v15-revision.csv). This is a pedagogical adaptation informed by the PCIC, not an official word-level CEFR certification or an exhaustive semantic audit of every entry. The pre-existing 1,039 screening flags were not blindly transferred. Specialized and borderline terms may need later teacher review.

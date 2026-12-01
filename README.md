@@ -1,17 +1,18 @@
-# Habla · v1.4.0
+# Habla · v1.5.0
 
-Hebrew-first, offline-capable Spanish practice web app. A0 is pre-A1; these are working difficulty bands, not certified CEFR syllabi.
+Free, Hebrew-first Spanish learning app hosted on GitHub Pages. A0 is preparation for A1. Vocabulary placement is informed by CEFR descriptors and Instituto Cervantes PCIC, not certified.
 
-## Changes in v1.4
-- 2,500 distinct learning targets (words and expressions, counted after normalizing leading definite articles), 2,505 pack entries including five previously existing cross-level duplicates marked as review, 501 five-word packs. A0: 50 packs; A1: 100; A2: 151; B1/B1+: 200. Retains existing 45 rows, IDs and pack positions per level; no new cross-level duplicates. Newly added entries have Spanish/Hebrew meanings, speech/listening and active-recall variants; contextual examples and image questions are available where authored/suitable, not for every entry. Some B1 vocabulary is more advanced. No independent linguistic review.
-- 12,846 vocabulary question variants across packs, 15,569 structured question variants overall (including 2,723 non-vocabulary questions), plus generated numbers. Only the active pack is used in focused vocabulary practice. The original examples remain unchanged. Local glossary has 2,874 entries, including inflections and terms; compound expressions and every constituent word are not guaranteed to have context-sensitive translations.
-- Internal per-profile learning memory migrates prior pack attempts once. Tracks correct/incorrect/accent results, mastery stages and next-review times. Successful spaced repetitions extend the interval to 1, 3, 7, 14 or 30 days; errors reduce the stage and schedule short review. Focused practice prioritizes unpracticed and weak words within the current pack. Automatic lessons may review previously attempted due words from earlier packs; lower-level weak words are sampled much less frequently. No per-word mastery display. The memory is stored locally and can be inspected with browser developer tools; this is not server-enforced confidentiality.
-- When the active local profile is named יהונתן, the bottom navigation shows a Management tab to the left of Leaders. This is a local demonstration, NOT identity verification or secure administrator authorization. It displays local user and content totals and links to existing profile management. No personal scores or names are hard-coded in the repository other than the requested local admin display-name condition.
-- Existing local storage key, profile IDs, progress, scores, timer, microphone and feedback are preserved. Offline cache version bumped.
-- No paid AI/API or Supabase service configured. Local overlap feedback remains approximate, not semantic/grammatical AI assessment.
+## Curriculum
+- 3,155 distinct vocabulary targets (2,500 retained + 655 new); 631 packs of five. A0 250, A1 500, A2 755, B1 1,000, B2 650. B2 has 575 core and 75 opt-in specialist/enrichment targets. All four existing levels retain at least their previous unique target counts.
+- 19,003 structured question variants across all levels including optional enrichment, plus generated number questions. 3,408 glossary entries; 226 vocabulary entries have authored example sentences. Local glosses may not cover all words or senses.
+- 80 B2 grammar, 16 listening, 20 writing and 20 speaking exercises, plus vocabulary and numbers. No paid AI. Open-answer scores are approximate lexical overlap, not full semantic/grammatical assessment; speech feedback uses the browser's transcription.
+- Internal adaptive review, five-word focused vocabulary packs, manual confirmation to advance. B2 enrichment opt-in after the core, no specialist material compulsory.
+- Progress migration by stable word keys; existing profile IDs, attempts, points, study sessions, and prior pack approvals preserved. Pack numbers may change. Legacy duplicate IDs resolve to canonical words. Old question IDs are recognized for history and same-day score. Local storage remains on the same origin/key.
+- Automatic 5/15/30 minute lessons and untimed focused practice. Local admin tab for the name יהונתן is a demonstration, not secure authorization.
+- Offline cache bumped. No cloud integration or paid infrastructure enabled.
 
-## Checks
-Parsed JavaScript; simulated DOM/storage and clock tests across all 501 packs checked unique IDs, choice validity, all five target words, pack advancement, admin navigation visibility, migration without double-counting, review due dates, lower-level review exclusion, spaced repetition stages, persistence, and timed vs untimed practice. Tests are not live device or independent language validation. Newly appended vocabulary lacks an individually authored context sentence in most entries. Test real browser behavior after GitHub Pages deployment.
+## Validation and sources
+See [CEFR audit and revision](docs/CEFR_AUDIT.md). The original automated PCIC scan was successfully run against all six inventories; its results were screening signals, not automatic word-level classifications. This revision was checked with simulated JavaScript DOM/storage tests across all 631 packs and B2 modes, including migration and optional enrichment. No independent teacher certification or live device test.
 
 ## Cloud
-Supabase is not connected to Habla yet. For real family accounts, create server-verified identities, role-based administrator access, row-level policies, synchronized records and offline queue/reconciliation. Never put database passwords, secret keys or service_role keys in the public client/repository. Free plan only; no external paid AI. Existing offline functionality should remain independent of backend availability. On pause, cloud login/synchronization/shared leaderboard will be unavailable until resumed, while cached/local practice can continue.
+See [Supabase setup draft](docs/SUPABASE_SETUP.md). No database migration has been applied, and cloud synchronization is not live. Keep free plan, never put service-role credentials or passwords in the public repo.
