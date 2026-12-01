@@ -121,55 +121,7 @@ def main():
     test()
     if args.fixtures:return
     data=pathlib.Path(args.input).read_text(encoding='utf-8')
-    rows=json.loads(re.search(r'^const VOCAB_ROWS=(.*);)
-    all_entries=collections.defaultdict(list)
-    for filename,levels in PAGES:
-        if args.html_dir:
-            markup=(pathlib.Path(args.html_dir)/filename).read_text(encoding='utf-8')
-        else:
-            req=urllib.request.Request(BASE+filename,headers={'User-Agent':'Habla curriculum audit (educational; one request per page)'})
-            with urllib.request.urlopen(req,timeout=20) as res:
-                markup=res.read().decode('utf-8',errors='strict')
-        found=collect(markup,levels)
-        if any(len(found[l])<30 for l in levels):
-            raise ValueError(f'Parser coverage too low: {filename}; do not infer level matches')
-        print(filename, {l:len(found[l]) for l in levels})
-        for l,items in found.items():all_entries[l].extend(items)
-    exact,tokens=matches(all_entries)
-    # Source sanity checks against manually inspected official table cells.
-    for key,level in [('mesa','A1'),('farmacia','A1'),('lavadora','A2'),('cajero automático','A2'),('congelador','B1'),('ático','B2')]:
-        if level not in exact.get(key,set()):
-            raise ValueError(f'Sanity check failed: {key} {level}; review parser')
-    report=[]
-    summary=collections.defaultdict(collections.Counter)
-    for level,items in rows.items():
-        for r in items:
-            key=norm(r['word']); literal=sorted(exact.get(key,set()),key=level_order)
-            weak=sorted(tokens.get(key,set()),key=level_order) if ' ' not in key else []
-            if literal:
-                first=literal[0]
-                if level=='A0':status='preA1_course_review'
-                elif level_order(first)>level_order(level):status='later_literal_mention_review'
-                elif level_order(first)<level_order(level):status='earlier_literal_mention_review'
-                else:status='same_level_literal_mention'
-            else:
-                first=''
-                status='token_only_manual_review' if weak else 'no_literal_match_manual_review'
-            summary[level][status]+=1
-            report.append({'id':r['id'],'word':r['word'],'habla_level':level,
-              'pcic_literal_levels':'|'.join(literal),'earliest_literal_mention':first,
-              'pcic_token_levels':'|'.join(weak),'status':status,
-              'legacy_review':str(bool(r.get('legacyReview'))).lower()})
-    with open(args.out,'w',newline='',encoding='utf-8') as f:
-        writer=csv.DictWriter(f,fieldnames=list(report[0]));writer.writeheader();writer.writerows(report)
-    print('AUDIT SUMMARY',json.dumps(summary,ensure_ascii=False,sort_keys=True))
-    print('Rows',len(report),'distinct Habla targets',len({norm(r['word']) for r in report}))
-    for r in report:
-        if r['status']=='later_literal_mention_review':
-            print('REVIEW',r['habla_level'],r['word'],'=>',r['earliest_literal_mention'])
-    print('Candidate source mentions only. Do not treat as official per-word classifications.')
-if __name__=='__main__':main()
-,data,re.M).group(1))
+    rows=json.loads(re.search(r'^const VOCAB_ROWS=(.*);$',data,re.M).group(1))
     all_entries=collections.defaultdict(list)
     for filename,levels in PAGES:
         if args.html_dir:
