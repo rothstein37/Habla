@@ -1,4 +1,4 @@
-# Habla · v1.5.0
+# Habla · v1.6.0
 
 Free, Hebrew-first Spanish learning app hosted on GitHub Pages. A0 is preparation for A1. Vocabulary placement is informed by CEFR descriptors and Instituto Cervantes PCIC, not certified.
 
@@ -8,11 +8,11 @@ Free, Hebrew-first Spanish learning app hosted on GitHub Pages. A0 is preparatio
 - 80 B2 grammar, 16 listening, 20 writing and 20 speaking exercises, plus vocabulary and numbers. No paid AI. Open-answer scores are approximate lexical overlap, not full semantic/grammatical assessment; speech feedback uses the browser's transcription.
 - Internal adaptive review, five-word focused vocabulary packs, manual confirmation to advance. B2 enrichment opt-in after the core, no specialist material compulsory.
 - Progress migration by stable word keys; existing profile IDs, attempts, points, study sessions, and prior pack approvals preserved. Pack numbers may change. Legacy duplicate IDs resolve to canonical words. Old question IDs are recognized for history and same-day score. Local storage remains on the same origin/key.
-- Automatic 5/15/30 minute lessons and untimed focused practice. Local admin tab for the name יהונתן is a demonstration, not secure authorization.
-- Offline cache bumped. No cloud integration or paid infrastructure enabled.
+- Automatic 5/15/30 minute lessons and untimed focused practice. The cloud admin tab is shown only for an enabled authenticated admin; local profiles no longer grant cloud administration.
+- Offline cache bumped. Supabase Free integration implemented; first real admin account requires one-time activation. No paid infrastructure enabled.
 
 ## Validation and sources
 See [CEFR audit and revision](docs/CEFR_AUDIT.md). The original automated PCIC scan was successfully run against all six inventories; its results were screening signals, not automatic word-level classifications. This revision was checked with simulated JavaScript DOM/storage tests across all 631 packs and B2 modes, including migration and optional enrichment. No independent teacher certification or live device test.
 
 ## Cloud
-See [Supabase setup draft](docs/SUPABASE_SETUP.md). No database migration has been applied, and cloud synchronization is not live. Keep free plan, never put service-role credentials or passwords in the public repo.
+See [Habla 1.6 cloud guide](docs/CLOUD_V16.md) and live schema migrations. Supabase Free backend and client are integrated. First real admin account activation and production signed-in device verification remain. Keep free plan; never put service-role credentials or passwords in the public repo.

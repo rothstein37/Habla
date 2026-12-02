@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "bankVersion": "2026-12-01",
   "structuredQuestions": 19003,
   "levels": {
@@ -84,10 +84,12 @@
   "originalBankQuestions": 3170,
   "vocabularySlots": 3155,
   "legacyReviewDuplicates": 0,
-  "cloudConnected": false,
+  "cloudConnected": true,
   "paidAI": false,
   "legacyWordAliases": 5,
   "coreVocabularyWords": 3080,
   "optionalEnrichmentWords": 75,
-  "curriculumRevision": "pcic-informed-pedagogical-review"
+  "curriculumRevision": "pcic-informed-pedagogical-review",
+  "cloudRequiresFirstActivation": true,
+  "cloudArchitecture": "authenticated membership + append-only events + offline outbox"
 }
