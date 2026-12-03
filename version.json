@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "bankVersion": "2026-12-03",
   "structuredQuestions": 20531,
   "levels": {
@@ -93,7 +93,7 @@
       "reading": 96
     }
   },
-  "glossaryEntries": 3481,
+  "glossaryEntries": 3482,
   "vocabularyPacks": 631,
   "vocabularyWords": 3155,
   "originalBankQuestions": 4490,
@@ -107,7 +107,7 @@
   "curriculumRevision": "pcic-informed-pedagogical-review",
   "cloudRequiresFirstActivation": false,
   "cloudArchitecture": "authenticated membership + append-only events + offline outbox",
-  "dialect": "es-AR",
+  "dialect": "Latin American tuteo with Argentine vocabulary and es-AR voice preference",
   "readingTexts": 240,
   "readingQuestionVariants": 480,
   "exampleWords": 274,
