@@ -50,7 +50,7 @@ async function admin(req){
  if(!m?.enabled||m.member_role!=='admin')fail(403,'הפעולה מיועדת למנהל בלבד.');
  return m;
 }
-async function release(inv,claim){try{await db('habla_invites',{code_hash:eq(inv.code_hash),claim_id:eq(claim)},'PATCH',{used_at:null,claim_id:null});}catch{}}
+async function release(inv,claim){try{await db('habla_invites',{code_hash:eq(inv.code_hash),claim_id:eq(claim)},'PATCH',{used_at:null,claim_id:null,provision_email:null});}catch{}}
 async function redeem(b){
  const raw=typeof b.code==='string'?b.code.trim().toLowerCase().replace(/-/g,''):'';
  const pass=b.password;
@@ -69,7 +69,8 @@ async function redeem(b){
    if(await memberByName(inv.display_name))fail(409,'כבר קיים חשבון בשם זה.');
    if(inv.member_role==='admin'&&(await db('habla_members',{member_role:'eq.admin',select:'user_id',limit:'1'})).length)fail(409,'כבר קיים מנהל.');
    email='u-'+crypto.randomUUID()+'@habla.example.com';
-   const u=await call('/auth/v1/admin/users',{method:'POST',admin:true,body:{email,password:pass,email_confirm:true}});
+   const reserved=await db('habla_invites',{code_hash:eq(inv.code_hash),claim_id:eq(claim)},'PATCH',{provision_email:email});if(reserved?.length!==1)fail(409,'ההזמנה אינה תקפה.');
+   const u=await call('/auth/v1/admin/users',{method:'POST',admin:true,body:{email,password:pass,email_confirm:true,app_metadata:{habla_invite_claim:claim}}});
    authId=u?.id||u?.user?.id;
    if(!authId||!uuid.test(authId))fail(500,'לא ניתן היה ליצור חשבון.');
    await db('habla_members',{},'POST',{user_id:authId,display_name:inv.display_name,login_key:inv.login_key,auth_email:email,member_role:inv.member_role,initial_level:inv.initial_level,enabled:true});
@@ -94,7 +95,7 @@ Deno.serve(async req=>{
   const raw=await req.text();if(raw.length>8192)fail(413,'בקשה גדולה מדי.');
   let b;try{b=JSON.parse(raw);}catch{fail(400,'בקשה לא תקינה.');}
   if(!b||typeof b!=='object'||Array.isArray(b))fail(400,'בקשה לא תקינה.');
-  if(b.action==='health')return reply({ok:true,version:'1.6.0'});
+  if(b.action==='health')return reply({ok:true,version:'1.7.0'});
   if(b.action==='login'){
    const name=clean(b.name),pass=b.password;
    if(!name||name.length>35||typeof pass!=='string'||pass.length>128||!pass)fail(400,'יש להזין שם וסיסמה.');

@@ -1,4 +1,8 @@
-# Habla · v1.6.0
+# Habla · v1.7.0
+
+Free Hebrew-first Argentine Spanish family learning app. [Open Habla](https://rothstein37.github.io/Habla/). See [v1.7 release notes and test checklist](docs/HABLA_V17.md). 3,155 targets, 631 packs, 240 reading passages, 19,688 question variants, A0–B2. Supabase Free cloud accounts by invitation only. No paid AI. Optional Web Push requires browser consent.
+
+## Previous design and curriculum notes
 
 Free, Hebrew-first Spanish learning app hosted on GitHub Pages. A0 is preparation for A1. Vocabulary placement is informed by CEFR descriptors and Instituto Cervantes PCIC, not certified.
 
