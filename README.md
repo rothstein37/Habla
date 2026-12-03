@@ -1,6 +1,6 @@
-# Habla · v1.7.0
+# Habla · v1.8.0
 
-Free Hebrew-first Argentine Spanish family learning app. [Open Habla](https://rothstein37.github.io/Habla/). See [v1.7 release notes and test checklist](docs/HABLA_V17.md). 3,155 targets, 631 packs, 240 reading passages, 19,688 question variants, A0–B2. Supabase Free cloud accounts by invitation only. No paid AI. Optional Web Push requires browser consent.
+Free Hebrew-first Argentine Spanish family learning app. [Open Habla](https://rothstein37.github.io/Habla/). See [v1.7 release notes and test checklist](docs/HABLA_V17.md). 3,155 targets, 631 packs, 240 reading passages, 20,531 question variants, A0–B2. Supabase Free cloud accounts by invitation only. No paid AI. Optional Web Push requires browser consent.
 
 ## Previous design and curriculum notes
 
@@ -20,3 +20,7 @@ See [CEFR audit and revision](docs/CEFR_AUDIT.md). The original automated PCIC s
 
 ## Cloud
 See [Habla 1.6 cloud guide](docs/CLOUD_V16.md) and live schema migrations. Supabase Free backend and client are integrated. First real admin account activation and production signed-in device verification remain. Keep free plan; never put service-role credentials or passwords in the public repo.
+
+
+## v1.8
+See [v1.8 release and validation notes](docs/HABLA_V18.md).
