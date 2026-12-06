@@ -1,0 +1,3 @@
+# Habla 1.8.2
+
+Hebrew remains preferred; a curated offline Spanish–English fallback covers 1,037 previously unrecognized tokens across the active static curriculum. English is marked (EN). Out-of-corpus tokens render as plain text rather than showing a missing-translation message. No external translation requests. Token glosses are context-independent and can have multiple senses; not a native-speaker audit. Regression audit: 4,490 bank entries, 631 packs / 16,352 generated variants, 480 reading questions, vocabulary example fields and sampled generated numbers. No changes to accounts, scores or progress.

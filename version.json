@@ -1,5 +1,5 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "bankVersion": "2026-12-03",
   "structuredQuestions": 20531,
   "levels": {
@@ -118,5 +118,7 @@
   "pushRequiresOptIn": true,
   "weekStart": "Sunday 00:00 Asia/Jerusalem",
   "readingAudio": true,
-  "resetEpoch": true
+  "resetEpoch": true,
+  "englishFallbackEntries": 1037,
+  "glossaryCoverageAudit": "All authored bank fields, vocabulary pack variants, vocabulary examples and sampled generated numbers; unknown out-of-corpus tokens are plain text."
 }
