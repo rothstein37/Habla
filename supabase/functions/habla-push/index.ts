@@ -69,7 +69,7 @@ async function member(req){
  const token=(req.headers.get('Authorization')||'').replace(/^Bearer\s+/i,'');if(!token||token.length>10000)fail(401,'יש להתחבר.');
  let u;try{u=await request('/auth/v1/user',{admin:false,token});}catch{fail(401,'יש להתחבר מחדש.');}
  if(!u?.id||u.is_anonymous)fail(401,'יש להתחבר.');
- const m=(await db('habla_members',{user_id:eq(u.id),enabled:'eq.true',select:'user_id',limit:'1'}))[0];if(!m)fail(403,'החשבון אינו מורשה.');return m;
+ const m=(await db('habla_members',{user_id:eq(u.id),enabled:'eq.true',select:'user_id,progress_epoch',limit:'1'}))[0];if(!m)fail(403,'החשבון אינו מורשה.');return m;
 }
 function sameSecret(a,b){if(typeof a!=='string'||typeof b!=='string'||a.length!==b.length||a.length!==64)return false;let d=0;for(let i=0;i<a.length;i++)d|=a.charCodeAt(i)^b.charCodeAt(i);return d===0;}
 Deno.serve(async req=>{
@@ -78,7 +78,7 @@ Deno.serve(async req=>{
  if(req.headers.get('Origin')&&req.headers.get('Origin')!==ORIGIN)return reply({error:'Origin not allowed'},403);
  try{
   const raw=await req.text();if(raw.length>8192)fail(413,'בקשה גדולה מדי.');let b;try{b=JSON.parse(raw);}catch{fail(400,'בקשה לא תקינה.');}
-  if(b?.action==='health')return reply({ok:true,version:'1.7.0'});
+  if(b?.action==='health')return reply({ok:true,version:'1.7.1'});
   if(b?.action==='run'||b?.action==='initialize'){
    const t=(await db('habla_push_config',{id:'eq.1',select:'job_token'}))[0];
    if(!sameSecret(req.headers.get('x-habla-job'),t?.job_token))fail(403,'Forbidden');
@@ -111,7 +111,7 @@ Deno.serve(async req=>{
    if(typeof endpoint!=='string'||!endpointURL(endpoint))fail(400,'שירות התראות זה אינו נתמך.');
    try{if(un64(p256dh).length!==65||un64(auth_key).length!==16)throw new Error();await crypto.subtle.importKey('raw',un64(p256dh),{name:'ECDH',namedCurve:'P-256'},false,[]);}catch{fail(400,'מפתחות ההתראה אינם תקינים.');}
    await db('habla_push_subscriptions',{on_conflict:'endpoint'},'POST',{endpoint,user_id:m.user_id,p256dh,auth_key,updated_at:new Date().toISOString()},'resolution=merge-duplicates,return=minimal');
-   await db('habla_learning_events',{on_conflict:'user_id,event_id'},'POST',{user_id:m.user_id,event_id:'visit:'+day(),event_type:'app_visit',occurred_at:new Date().toISOString(),payload:{day:day()}},'resolution=ignore-duplicates,return=minimal');
+   await db('habla_learning_events',{on_conflict:'user_id,event_id'},'POST',{user_id:m.user_id,event_id:'visit:'+day(),event_type:'app_visit',occurred_at:new Date().toISOString(),payload:{day:day(),progress_epoch:m.progress_epoch}},'resolution=ignore-duplicates,return=minimal');
    return reply({ok:true});
   }
   if(b?.action==='unsubscribe'){if(typeof b.endpoint!=='string'||!endpointURL(b.endpoint))fail(400,'בקשה לא תקינה.');await db('habla_push_subscriptions',{endpoint:eq(b.endpoint),user_id:eq(m.user_id)},'DELETE');return reply({ok:true});}
